@@ -17,7 +17,7 @@ EXPERIENCE
   blackbolt-1.jpg  blackbolt-2.jpg  blackbolt-3.jpg
 
 HOBBIES
-  hobby-1.jpg   hobby-2.jpg   hobby-3.jpg
+  hobby-1.jpg   hobby-2.jpg   hobby-3.jpg   hobby-4.jpg
 
 Tip: shrink phone photos at squoosh.app (MozJPEG, about 1600 px wide) so the
 site loads fast. iPhone .HEIC photos must be converted to .jpg.
