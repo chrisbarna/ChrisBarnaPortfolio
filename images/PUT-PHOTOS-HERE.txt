@@ -1,16 +1,23 @@
-Put your photos in this folder using these exact names (lowercase).
-They show up on the site automatically. Until a file is added, the site shows
-a gray placeholder box with the expected name.
+Put your photos in this folder using these exact names (all lowercase, .jpg).
+They appear on the site automatically. Until a photo is added, the site shows
+a gray box with the file name it's waiting for.
 
-headshot.jpg
+HOME
+  headshot.jpg   pgg.jpg   blackbolt.jpg   hobbies.jpg
+  (the Lab Work card uses clock-final.jpg)
 
-clock-final.jpg        clock-step1.jpg        clock-step2.jpg        clock-step3.jpg
-screwdriver-final.jpg  screwdriver-step1.jpg  screwdriver-step2.jpg  screwdriver-step3.jpg
-trivet-final.jpg       trivet-step1.jpg       trivet-step2.jpg       trivet-step3.jpg
+PROJECTS
+  clock-final.jpg        clock-step1.jpg        clock-step2.jpg        clock-step3.jpg
+  screwdriver-final.jpg  screwdriver-step1.jpg  screwdriver-step2.jpg  screwdriver-step3.jpg
+  trivet-final.jpg       trivet-step1.jpg       trivet-step2.jpg       trivet-step3.jpg
+  gdt-original.jpg       gdt-updated.jpg        gdt-3d-model.jpg
 
-gdt-original.jpg       (the provided drawing)
-gdt-updated.jpg        (your revised drawing, exported as a high-res image)
-gdt-3d-model.jpg       (screenshot of your 3D model with annotations)
+EXPERIENCE
+  pgg-1.jpg        pgg-2.jpg        pgg-3.jpg
+  blackbolt-1.jpg  blackbolt-2.jpg  blackbolt-3.jpg
 
-Tip: phone photos are huge. Resize them to about 1600 px wide before uploading
-so the site loads fast (free tools: squoosh.app or tinypng.com).
+HOBBIES
+  hobby-1.jpg   hobby-2.jpg   hobby-3.jpg
+
+Tip: shrink phone photos at squoosh.app (MozJPEG, about 1600 px wide) so the
+site loads fast. iPhone .HEIC photos must be converted to .jpg.
