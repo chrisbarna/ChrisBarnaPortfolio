@@ -1,10 +1,11 @@
-# MECH 200 Portfolio
+# Portfolio
 
-Plain HTML/CSS portfolio site, hosted on GitHub Pages.
+Plain HTML/CSS portfolio, hosted on GitHub Pages.
 
-- `index.html`: home page (intro, skills, projects, experience, contact)
-- `clock.html`, `screwdriver.html`, `trivet.html`: project pages
-- `gdt.html`: GD&T analysis page
-- `style.css`: all styling (colors and fonts are at the top)
-- `script.js`: menu, photo placeholders, cost calculator
-- `images/`: photos (see `PUT-PHOTOS-HERE.txt` for file names)
+- `index.html`: home page
+- `clock.html`, `screwdriver.html`, `trivet.html`, `gdt.html`: projects (Projects dropdown)
+- `pgg.html`, `blackbolt.html`: experience
+- `hobbies.html`: hobbies
+- `style.css`: all styling (colors and fonts at the top)
+- `script.js`: menu, photo placeholders, scroll fade-ins, cost calculator
+- `images/`: photos (see `PUT-PHOTOS-HERE.txt`)

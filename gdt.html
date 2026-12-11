@@ -3,40 +3,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GD&amp;T Analysis | Your Name, Mechanical Engineering</title>
-  <meta name="description" content="GD&T analysis and drawing update: datum structure, feature control frames, surface finish, and model-based definition.">
+  <title>GD&amp;T Analysis | Your Name</title>
+  <meta name="description" content="GD&T analysis and drawing update: datums, feature control frames, surface finish, and model-based definition.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<header class="site-header">
-  <div class="container nav-wrap">
-    <a class="brand" href="index.html">Your Name<span>MECH ENG · CSU</span></a>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
-    <nav class="site-nav" aria-label="Main">
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">your.name<b>_</b></a>
+    <button class="burger" aria-label="Open menu">&#9776;</button>
+    <nav class="links" aria-label="Main">
       <a href="index.html">Home</a>
-      <a href="clock.html">Clock</a>
-      <a href="screwdriver.html">Screwdriver</a>
-      <a href="trivet.html">Trivet</a>
-      <a href="gdt.html">GD&amp;T</a>
-      <a href="index.html#contact" class="nav-cta">Contact</a>
+      <div class="dd">
+        <button>Projects<span class="chev">&#9660;</span></button>
+        <div class="dd-menu">
+          <a href="clock.html">Clock <span>01</span></a>
+          <a href="screwdriver.html">Screwdriver <span>02</span></a>
+          <a href="trivet.html">Trivet <span>03</span></a>
+          <a href="gdt.html">GD&amp;T Analysis <span>04</span></a>
+        </div>
+      </div>
+      <a href="pgg.html">PG&amp;G</a>
+      <a href="blackbolt.html">Blackbolt Intern</a>
+      <a href="hobbies.html">Hobbies</a>
+      <a href="index.html#contact" class="cta-nav">Contact</a>
     </nav>
   </div>
 </header>
 
-<main id="main">
+<main id="main" class="wrap">
 
-<section class="page-hero">
-  <div class="container">
-    <nav class="crumbs"><a href="index.html#projects">Projects</a> / GD&amp;T Analysis</nav>
-    <span class="eyebrow">Drawing analysis</span>
-    <h1>GD&amp;T Analysis &amp; Drawing Update</h1>
-    <p class="lead">I reviewed a provided part drawing, found where it failed to communicate design intent, and re-toleranced it to ASME Y14.5 with a full datum reference frame, feature control frames, and surface finish callouts.</p>
+<section class="paper page-hero">
+  <span class="corner br">PRJ-04 · SCALE 1:1</span>
+  <nav class="crumbs"><a href="index.html#explore">Projects</a> / GD&amp;T Analysis</nav>
+  <span class="lbl">DRAWING ANALYSIS · PROJECT 04</span>
+  <h1>GD&amp;T Analysis &amp; Drawing Update</h1>
+  <p class="lead">I reviewed a provided part drawing, found where it failed to communicate design intent, and re-toleranced it to ASME Y14.5 with a datum reference frame, feature control frames, and surface finish callouts.</p>
     <div class="jump"><a href="#compare">Before / after</a><a href="#datums">Datums</a><a href="#fcf">Feature controls</a><a href="#finish">Surface finish</a><a href="#mbd">3D / MBD</a></div>
     <dl class="facts">
       <div><dt>Part</dt><dd>[Part name]</dd></div>
@@ -44,138 +51,105 @@
       <div><dt>Software</dt><dd>[SolidWorks]</dd></div>
       <div><dt>Units</dt><dd>[Inch]</dd></div>
     </dl>
-  </div>
 </section>
 
 <section id="compare">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">01 · Before / after</span>
-      <h2>The drawing</h2>
-      <p>Click either drawing to open it full size.</p>
-    </div>
-    <div class="grid-2 compare">
-      <figure>
-        <a href="images/gdt-original.jpg" target="_blank"><div class="media ar-4-3 contain"><img src="images/gdt-original.jpg" alt="Original drawing (as provided)" data-label="Original drawing (as provided)" loading="lazy"></div></a>
-        <figcaption><b>Fig. 1</b>Original drawing, as provided. <span class="hint">View full size ↗</span></figcaption>
-      </figure>
-      <figure>
-        <a href="images/gdt-updated.jpg" target="_blank"><div class="media ar-4-3 contain"><img src="images/gdt-updated.jpg" alt="Your updated drawing" data-label="Your updated drawing" loading="lazy"></div></a>
-        <figcaption><b>Fig. 2</b>My revision with GD&amp;T applied. <span class="hint">View full size ↗</span></figcaption>
-      </figure>
-    </div>
-    <h3 style="margin-top:40px">Problems with the original</h3>
-    <div class="grid-3">
-      <div class="card"><span class="num">01</span><p>[e.g. There was no datum reference frame, so features were located with ± coordinate tolerances that stack up and can't be inspected consistently.]</p></div>
-      <div class="card"><span class="num">02</span><p>[e.g. The hole pattern had no positional control, so there was no guarantee the mating bolts would assemble.]</p></div>
-      <div class="card"><span class="num">03</span><p>[e.g. There were no surface finish callouts, so the machinist had to guess which faces were functional.]</p></div>
-    </div>
+  <div class="section-head reveal"><span class="lbl">01 · before / after</span><h2>The drawing</h2><p>Click either drawing to open it full size.</p></div>
+  <div class="grid-2 compare">
+    <figure class="reveal">
+      <a href="images/gdt-original.jpg" target="_blank"><div class="media ar-4-3 contain"><img src="images/gdt-original.jpg" alt="Original drawing" data-label="Original drawing" loading="lazy"></div></a>
+      <figcaption><b>FIG. 1</b>Original drawing, as provided. <span class="hint">View full size ↗</span></figcaption>
+    </figure>
+    <figure class="reveal">
+      <a href="images/gdt-updated.jpg" target="_blank"><div class="media ar-4-3 contain"><img src="images/gdt-updated.jpg" alt="Your updated drawing" data-label="Your updated drawing" loading="lazy"></div></a>
+      <figcaption><b>FIG. 2</b>My revision with GD&amp;T applied. <span class="hint">View full size ↗</span></figcaption>
+    </figure>
+  </div>
+  <h3 style="margin-top:36px">Problems with the original</h3>
+  <div class="grid-3">
+    <div class="box reveal"><span class="num">01</span><p>[e.g. No datum reference frame. Features were located with ± coordinate tolerances that stack up and can't be inspected consistently.]</p></div>
+    <div class="box reveal"><span class="num">02</span><p>[e.g. The hole pattern had no positional control, so there was no guarantee mating bolts would assemble.]</p></div>
+    <div class="box reveal"><span class="num">03</span><p>[e.g. No surface finish callouts, so the machinist had to guess which faces were functional.]</p></div>
   </div>
 </section>
 
-<section class="section-alt" id="datums">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">02 · Datum structure</span>
-      <h2>How the part is located</h2>
-      <p>I picked the datums to match how the part actually sits in its assembly, so the tolerances describe real function.</p>
-    </div>
-    <div class="grid-3">
-      <div class="card datum-card"><span class="datum">A</span><div><h3>Primary</h3><p>[Feature, e.g. the bottom mounting face.] It's the largest mating surface and constrains 3 degrees of freedom (3 points of contact).</p></div></div>
-      <div class="card datum-card"><span class="datum">B</span><div><h3>Secondary</h3><p>[Feature, e.g. the long side edge or the center bore.] It constrains 2 more degrees of freedom (2 points of contact).</p></div></div>
-      <div class="card datum-card"><span class="datum">C</span><div><h3>Tertiary</h3><p>[Feature, e.g. the short end face.] It constrains the final degree of freedom (1 point of contact).</p></div></div>
-    </div>
+<section id="datums">
+  <div class="section-head reveal"><span class="lbl">02 · datum structure</span><h2>How the part is located</h2><p>I picked the datums to match how the part actually sits in its assembly, so the tolerances describe real function.</p></div>
+  <div class="grid-3">
+    <div class="box datum-box reveal"><span class="datum">A</span><div><h3>Primary</h3><p>[Feature, e.g. the bottom mounting face.] It's the largest mating surface and constrains 3 degrees of freedom (3 points of contact).</p></div></div>
+    <div class="box datum-box reveal"><span class="datum">B</span><div><h3>Secondary</h3><p>[Feature, e.g. the long side edge or center bore.] It constrains 2 more degrees of freedom (2 points of contact).</p></div></div>
+    <div class="box datum-box reveal"><span class="datum">C</span><div><h3>Tertiary</h3><p>[Feature, e.g. the short end face.] It constrains the final degree of freedom (1 point of contact).</p></div></div>
   </div>
 </section>
 
 <section id="fcf">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">03 · Feature control frames</span>
-      <h2>What I controlled and why</h2>
-    </div>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>Feature</th><th>Control</th><th>Feature control frame</th><th>Justification</th></tr></thead>
-        <tbody>
-          <tr><td><strong>[Bottom face] (Datum A)</strong></td><td>Flatness</td><td><span class="fcf"><span>⏥</span><span>0.05</span></span></td><td>[It seats against the mating part, so a warped face would rock and throw off every feature referenced to it.]</td></tr>
-          <tr><td><strong>[4× mounting holes]</strong></td><td>Position</td><td><span class="fcf"><span>⌖</span><span>⌀0.10 Ⓜ</span><span>A</span><span>B</span><span>C</span></span></td><td>[Guarantees the bolts assemble. MMC gives bonus tolerance as the holes depart from their smallest size, which lowers cost.]</td></tr>
-          <tr><td><strong>[Side wall]</strong></td><td>Perpendicularity</td><td><span class="fcf"><span>⟂</span><span>0.08</span><span>A</span></span></td><td>[It has to stand square to the mounting face so mating parts line up.]</td></tr>
-          <tr><td><strong>[Outer profile]</strong></td><td>Profile of a surface</td><td><span class="fcf"><span>⌓</span><span>0.25</span><span>A</span><span>B</span><span>C</span></span></td><td>[Controls the size, form, and location of the contour in one callout. It isn't a tight fit, so the tolerance can be loose.]</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="note">Example rows and values. Replace them with the controls on your drawing.</p>
+  <div class="section-head reveal"><span class="lbl">03 · feature control frames</span><h2>What I controlled and why</h2></div>
+  <div class="table-wrap reveal">
+    <table>
+      <thead><tr><th>Feature</th><th>Control</th><th>Feature control frame</th><th>Justification</th></tr></thead>
+      <tbody>
+        <tr><td><strong>[Bottom face] (Datum A)</strong></td><td>Flatness</td><td><span class="fcf"><span>⏥</span><span>0.05</span></span></td><td>[It seats against the mating part. A warped face would rock and throw off every feature referenced to it.]</td></tr>
+        <tr><td><strong>[4× mounting holes]</strong></td><td>Position</td><td><span class="fcf"><span>⌖</span><span>⌀0.10 Ⓜ</span><span>A</span><span>B</span><span>C</span></span></td><td>[Guarantees the bolts assemble. MMC gives bonus tolerance as the holes depart from their smallest size, which lowers cost.]</td></tr>
+        <tr><td><strong>[Side wall]</strong></td><td>Perpendicularity</td><td><span class="fcf"><span>⟂</span><span>0.08</span><span>A</span></span></td><td>[It has to stand square to the mounting face so mating parts line up.]</td></tr>
+        <tr><td><strong>[Outer profile]</strong></td><td>Profile of a surface</td><td><span class="fcf"><span>⌓</span><span>0.25</span><span>A</span><span>B</span><span>C</span></span></td><td>[Controls the size, form, and location of the contour in one callout. It isn't a tight fit, so the tolerance can be loose.]</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">Example rows and values. Replace them with the controls on your drawing.</p>
+</section>
+
+<section id="finish">
+  <div class="section-head reveal"><span class="lbl">04 · surface finish</span><h2>Surface finish callouts</h2><p>A tight finish only where function needs it. Over-specifying finish adds machining passes and cost.</p></div>
+  <div class="table-wrap reveal">
+    <table>
+      <thead><tr><th>Surface</th><th>Callout (Ra)</th><th>Typical process</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td><strong>[Datum A mounting face]</strong></td><td>63 µin (1.6 µm)</td><td>Finish milling</td><td>[Even contact with the mating part.]</td></tr>
+        <tr><td><strong>[Bore / pin hole]</strong></td><td>32 µin (0.8 µm)</td><td>Reaming or boring</td><td>[Precision fit with a bearing or pin.]</td></tr>
+        <tr><td><strong>[All other surfaces]</strong></td><td>125 µin (3.2 µm)</td><td>Standard machining</td><td>[Non-functional, so the default finish keeps cost down.]</td></tr>
+      </tbody>
+    </table>
   </div>
 </section>
 
-<section class="section-alt" id="finish">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">04 · Surface finish</span>
-      <h2>Surface finish callouts</h2>
-      <p>I specified a tight finish only where function needs it. Over-specifying finish adds machining passes and cost.</p>
-    </div>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>Surface</th><th>Callout (Ra)</th><th>Typical process</th><th>Why</th></tr></thead>
-        <tbody>
-          <tr><td><strong>[Datum A mounting face]</strong></td><td>63 µin (1.6 µm)</td><td>Finish milling</td><td>[Even contact with the mating part.]</td></tr>
-          <tr><td><strong>[Bore / pin hole]</strong></td><td>32 µin (0.8 µm)</td><td>Reaming or boring</td><td>[Precision fit with a bearing or pin.]</td></tr>
-          <tr><td><strong>[All other surfaces]</strong></td><td>125 µin (3.2 µm)</td><td>Standard machining</td><td>[Non-functional, so the default finish keeps cost down.]</td></tr>
-        </tbody>
-      </table>
-    </div>
+<section id="mbd" class="split">
+  <figure class="reveal">
+    <div class="media ar-4-3 contain"><img src="images/gdt-3d-model.jpg" alt="3D model with GD&amp;T annotations" data-label="3D model with GD&amp;T annotations" loading="lazy"></div>
+    <figcaption><b>FIG. 3</b>[3D model with tolerances attached as PMI, e.g. SolidWorks MBD or DimXpert.]</figcaption>
+  </figure>
+  <div class="reveal">
+    <span class="lbl">05 · model-based definition</span>
+    <h2>Taking it to 3D</h2>
+    <p class="muted">In model-based definition (MBD), the tolerances, datums, and finish callouts live directly on the 3D CAD model as product and manufacturing information (PMI) rather than only on a 2D drawing. CAM and inspection software can read that data directly, which cuts down on re-entry errors between design, the shop, and quality.</p>
+    <p class="muted">[Describe what you did, e.g. "I applied the same datum scheme in SolidWorks DimXpert and exported a 3D PDF."]</p>
   </div>
 </section>
 
-<section id="mbd">
-  <div class="container split">
-    <figure>
-      <div class="media ar-4-3 contain"><img src="images/gdt-3d-model.jpg" alt="3D model with GD&amp;T annotations (PMI)" data-label="3D model with GD&amp;T annotations (PMI)" loading="lazy"></div>
-      <figcaption><b>Fig. 3</b>[3D model with tolerances attached as PMI, e.g. from SolidWorks MBD or DimXpert.]</figcaption>
-    </figure>
-    <div>
-      <span class="eyebrow">05 · Model-based definition</span>
-      <h2>Taking it to 3D</h2>
-      <p>In model-based definition (MBD), the tolerances, datums, and finish callouts live directly on the 3D CAD model as product and manufacturing information (PMI) rather than only on a 2D drawing. CAM and CMM inspection software can read that data directly, which cuts down on re-entry errors between design, the shop, and quality.</p>
-      <p>[Describe what you did. For example: "I applied the same datum scheme in SolidWorks DimXpert and exported a 3D PDF," or "Here's how this part's drawing would translate to MBD."]</p>
-      <!-- OPTIONAL: link to an interactive model (Onshape public link, eDrawings, Sketchfab, etc.)
-      <a class="btn btn-ghost" href="PASTE-LINK" target="_blank" rel="noopener">Open interactive 3D model ↗</a>
-      -->
-    </div>
-  </div>
-</section>
-
-<section class="section-alt">
-  <div class="container">
-    <span class="eyebrow">Summary</span>
-    <h2>Design intent</h2>
-    <p style="max-width:70ch">[2–3 sentences: what this part does, which features matter most for that function, and how the updated drawing makes sure any shop could produce a part that works, without over-tolerancing features that don't matter.]</p>
-    <h3 style="margin-top:32px">References</h3>
-    <ol class="refs">
-      <li>ASME Y14.5-2018, <em>Dimensioning and Tolerancing</em>. American Society of Mechanical Engineers, 2019.</li>
-      <li>[MECH 200 lecture notes, "GD&amp;T," Colorado State University, Fall 2026.]</li>
-      <li>[Any other textbook or website you used.]</li>
-    </ol>
+<section>
+  <span class="lbl">// summary</span>
+  <h2>Design intent</h2>
+  <p class="muted" style="max-width:70ch">[2–3 sentences: what this part does, which features matter most for that function, and how the updated drawing makes sure any shop could produce a working part without over-tolerancing features that don't matter.]</p>
+  <h3 style="margin-top:28px">References</h3>
+  <ol class="refs">
+    <li>ASME Y14.5-2018, <em>Dimensioning and Tolerancing</em>. American Society of Mechanical Engineers, 2019.</li>
+    <li>[MECH 200 lecture notes, "GD&amp;T," Colorado State University, Fall 2026.]</li>
+  </ol>
     <div class="pager">
-      <a href="trivet.html"><small>← Previous</small>Trivet</a>
-      <a class="next" href="index.html"><small>Back to →</small>Home</a>
+      <a href="trivet.html"><small>← PREVIOUS</small>Trivet</a>
+      <a class="next" href="pgg.html"><small>NEXT →</small>PG&amp;G</a>
     </div>
-  </div>
 </section>
 </main>
 
-<footer class="site-footer">
-  <div class="container footer-wrap">
-    <div><strong>Your Name</strong><br><span>Mechanical Engineering · Colorado State University</span></div>
-    <div class="footer-links">
+<footer>
+  <div class="wrap foot">
+    <span>© <span data-year>2026</span> Your Name · Mechanical Engineering · Colorado State University</span>
+    <nav>
       <a href="mailto:yourname@colostate.edu">Email</a>
       <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a>
       <a href="resume.pdf" target="_blank">Résumé</a>
-    </div>
+    </nav>
   </div>
-  <div class="container footer-note">© <span data-year>2026</span> Your Name · Built by hand with HTML &amp; CSS, hosted on GitHub Pages.</div>
 </footer>
 </body>
 </html>
