@@ -9,6 +9,7 @@ if (burger && links) burger.addEventListener("click", () => links.classList.togg
 document.querySelectorAll(".dd > button").forEach((b) =>
   b.addEventListener("click", (e) => {
     e.stopPropagation();
+    document.querySelectorAll(".dd").forEach((d) => { if (d !== b.parentElement) d.classList.remove("open"); });
     b.parentElement.classList.toggle("open");
   })
 );
