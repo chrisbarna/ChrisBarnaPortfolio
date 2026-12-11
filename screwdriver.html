@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Screwdriver | Your Name, Mechanical Engineering</title>
+  <meta name="description" content="Lathe-Turned Screwdriver: process, lessons learned, and cost analysis from MECH 200 at Colorado State University.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Your Name<span>MECH ENG · CSU</span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="clock.html">Clock</a>
+      <a href="screwdriver.html">Screwdriver</a>
+      <a href="trivet.html">Trivet</a>
+      <a href="gdt.html">GD&amp;T</a>
+      <a href="index.html#contact" class="nav-cta">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumbs"><a href="index.html#projects">Projects</a> / Screwdriver</nav>
+    <span class="eyebrow">MECH 200 · Lab project 2 of 3</span>
+    <h1>Lathe-Turned Screwdriver</h1>
+    <p class="lead">A screwdriver turned and knurled on a manual lathe, with an analysis of what changes when you need fifty thousand of them.</p>
+    <div class="jump"><a href="#process">How I made it</a><a href="#lessons">Lessons learned</a><a href="#cost">Cost analysis</a><a href="#refs">References</a></div>
+    <dl class="facts">
+      <div><dt>Material</dt><dd>[e.g. 1018 steel / aluminum]</dd></div>
+      <div><dt>Processes</dt><dd>[e.g. Turning, knurling, heat treat]</dd></div>
+      <div><dt>Equipment</dt><dd>[e.g. Manual lathe, knurling tool]</dd></div>
+      <div><dt>Lab time</dt><dd>[X hours]</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section>
+  <div class="container split">
+    <figure>
+      <div class="media ar-4-3"><img src="images/screwdriver-final.jpg" alt="Photo of the finished screwdriver" data-label="Photo of the finished screwdriver" loading="lazy"></div>
+      <figcaption><b>Fig. 1</b>[Caption: the finished screwdriver, overall size, and material.]</figcaption>
+    </figure>
+    <div>
+      <span class="eyebrow">Overview</span>
+      <h2>The part</h2>
+      <p>[2–3 sentences: what the part is, what it's made of, and the requirements or tolerances you had to hit.]</p>
+      <p>[What you were responsible for and the result. Did it meet spec? What are you proudest of?]</p>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="process">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">01 · Process</span>
+      <h2>How I made it</h2>
+      <p>The main manufacturing steps, from raw stock to the finished part.</p>
+    </div>
+    <ol class="steps">
+      <li class="step">
+        <figure class="media ar-4-3"><img src="images/screwdriver-step1.jpg" alt="Screwdriver: step 1 photo" data-label="Screwdriver: step 1 photo" loading="lazy"></figure>
+        <div><h3>Turning the shaft</h3><p>[Facing, center drilling, and turning the shaft to diameter. Which tolerances mattered and how you held them.]</p></div>
+      </li>
+      <li class="step">
+        <figure class="media ar-4-3"><img src="images/screwdriver-step2.jpg" alt="Screwdriver: step 2 photo" data-label="Screwdriver: step 2 photo" loading="lazy"></figure>
+        <div><h3>Knurling the handle</h3><p>[Setting up the knurl, speed and pressure, and what a good versus bad knurl looked like.]</p></div>
+      </li>
+      <li class="step">
+        <figure class="media ar-4-3"><img src="images/screwdriver-step3.jpg" alt="Screwdriver: step 3 photo" data-label="Screwdriver: step 3 photo" loading="lazy"></figure>
+        <div><h3>Forming the tip</h3><p>[How you formed the flat or Phillips tip, plus any heat treatment and what it does to the steel.]</p></div>
+      </li>
+    </ol>
+    <!-- OPTIONAL VIDEO: upload a clip to YouTube (Unlisted is fine), click Share → Embed,
+         and paste the iframe inside the div below. Then delete these comment markers.
+    <div class="media ar-16-9" style="margin-top:48px">
+      PASTE IFRAME HERE
+    </div>
+    -->
+  </div>
+</section>
+
+<section id="lessons">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">02 · Reflection</span>
+      <h2>Lessons learned</h2>
+      <p>What I'd tell a student walking into this lab next semester.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card"><span class="num">01</span><h3>What went wrong</h3><p>[A real mistake, such as chatter, a dimension out of tolerance, a tool crash, or a bad finish. What caused it and how you fixed it.]</p></div>
+      <div class="card"><span class="num">02</span><h3>What I'd change</h3><p>[A different setup, operation order, tool, or speed and feed, and why it would be better.]</p></div>
+      <div class="card"><span class="num">03</span><h3>Tip for future students</h3><p>[One concrete, specific tip, such as "Measure twice before your finishing pass. You can't add material back."]</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="cost">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">03 · Econometrics</span>
+      <h2>One-off vs. mass production</h2>
+      <p>A one-off part has almost no setup cost but takes a lot of machine and labor time per part. Mass production spends heavily up front on tooling, fixtures, and programming, then makes each part fast and cheap. Splitting the setup cost over the quantity shows where each approach wins.</p>
+    </div>
+
+    <div class="formula">
+      <span class="label">Cost model per part</span>
+      Unit cost = Material + (Setup &amp; tooling ÷ Quantity) + (Cycle time ÷ 60 min/hr) × Shop rate
+      <span class="where">Shop rate = machine rate + labor rate ($/hr). Setup &amp; tooling is a one-time cost: fixtures, molds, dies, CNC programming.</span>
+    </div>
+
+    <!-- EDIT: The numbers below are EXAMPLES. Replace the value="..." numbers with your own estimates.
+         Readers can also change them live on the page. -->
+    <div class="calc" data-calc>
+      <div class="calc-col" data-scenario="oneoff">
+        <h3>Custom one-off</h3>
+        <p class="sub">How I made it in the lab</p>
+        <label>Material cost per part ($) <input type="number" min="0" step="0.01" value="6" data-k="mat"></label>
+        <label>Setup &amp; tooling, one-time ($) <input type="number" min="0" step="1" value="0" data-k="setup"></label>
+        <label>Cycle time per part (min) <input type="number" min="0" step="0.05" value="150" data-k="time"></label>
+        <label>Shop rate, machine + labor ($/hr) <input type="number" min="0" step="1" value="60" data-k="rate"></label>
+        <label>Quantity (parts) <input type="number" min="1" step="1" value="1" data-k="qty"></label>
+        <div class="calc-out">
+          <div class="eq" data-out="eq"></div>
+          <div class="big" data-out="unit"></div>
+          <div class="total" data-out="total"></div>
+        </div>
+      </div>
+      <div class="calc-col mass" data-scenario="mass">
+        <h3>Mass production</h3>
+        <p class="sub">Improved process at scale</p>
+        <label>Material cost per part ($) <input type="number" min="0" step="0.01" value="1.8" data-k="mat"></label>
+        <label>Setup &amp; tooling, one-time ($) <input type="number" min="0" step="1" value="40000" data-k="setup"></label>
+        <label>Cycle time per part (min) <input type="number" min="0" step="0.05" value="0.75" data-k="time"></label>
+        <label>Shop rate, machine + labor ($/hr) <input type="number" min="0" step="1" value="95" data-k="rate"></label>
+        <label>Quantity (parts) <input type="number" min="1" step="1" value="50000" data-k="qty"></label>
+        <div class="calc-out">
+          <div class="eq" data-out="eq"></div>
+          <div class="big" data-out="unit"></div>
+          <div class="total" data-out="total"></div>
+        </div>
+      </div>
+      <div class="calc-summary" data-summary></div>
+    </div>
+    <p class="note">Example values, for illustration. [Explain where your material prices, cycle times, and shop rates came from, and cite them below.]</p>
+
+    <h3 style="margin-top:48px">How I'd change the process at scale</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Operation</th><th>Lab process (one-off)</th><th>Mass-production process</th><th>Why it's cheaper or faster</th></tr></thead>
+        <tbody>
+<tr><td><strong>Shaft</strong></td><td>Manual lathe, one part at a time</td><td>CNC Swiss-type screw machine fed from bar stock</td><td>Runs unattended at seconds per part</td></tr>
+<tr><td><strong>Handle</strong></td><td>Turned and knurled aluminum</td><td>Injection-molded plastic handle</td><td>Cents per part once the mold is paid off</td></tr>
+<tr><td><strong>Tip</strong></td><td>Hand filing or grinding</td><td>Cold forging, then form grinding</td><td>Repeatable geometry and a much faster cycle</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Example rows. Replace them with the processes you actually used and the ones you'd propose.</p>
+    <p>[Discussion: at what quantity does the switch make sense (see the break-even above)? What trade-offs come with it, such as design changes for molding, material choice, quality control, or lead time? This is where the "well-reasoned" part of the rubric is earned.]</p>
+  </div>
+</section>
+
+<section id="refs">
+  <div class="container">
+    <span class="eyebrow">References</span>
+    <h2>Sources</h2>
+    <ol class="refs">
+      <li>[Author(s), <em>Textbook Title</em>, edition. Publisher, year.] (your MECH 200 textbook)</li>
+      <li>[Supplier, "Material price page," URL, accessed Month Day, Year.] (material cost source)</li>
+      <li>[MECH 200 lecture notes, "Topic," Colorado State University, Fall 2026.]</li>
+    </ol>
+    <div class="pager">
+      <a href="clock.html"><small>← Previous</small>Clock</a>
+      <a class="next" href="trivet.html"><small>Next →</small>Trivet</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-wrap">
+    <div><strong>Your Name</strong><br><span>Mechanical Engineering · Colorado State University</span></div>
+    <div class="footer-links">
+      <a href="mailto:yourname@colostate.edu">Email</a>
+      <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="resume.pdf" target="_blank">Résumé</a>
+    </div>
+  </div>
+  <div class="container footer-note">© <span data-year>2026</span> Your Name · Built by hand with HTML &amp; CSS, hosted on GitHub Pages.</div>
+</footer>
+</body>
+</html>
