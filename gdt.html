@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>GD&amp;T Analysis | Chris B</title>
-  <meta name="description" content="GD&T analysis and drawing update: datums, feature control frames, surface finish, and model-based definition.">
+  <meta name="description" content="GD&T update of a micrometer stand block drawing: feature functions, datum reference frame, and feature control frames to ASME Y14.5-2018.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -24,9 +24,8 @@
         <div class="dd-menu">
           <a href="clock.html">Clock <span>01</span></a>
           <a href="coaster.html">CNC Coaster <span>02</span></a>
-          <a href="molded-screwdriver.html">Injection-Molded Screwdriver <span>03</span></a>
-          <a href="screwdriver.html">Drop-Forged Screwdriver <span>04</span></a>
-          <a href="gdt.html">GD&amp;T Analysis <span>05</span></a>
+          <a href="screwdriver.html">Drop-Forged Screwdriver <span>03</span></a>
+          <a href="gdt.html">GD&amp;T Analysis <span>04</span></a>
         </div>
       </div>
       <div class="dd">
@@ -43,104 +42,60 @@
 </header>
 
 <main id="main" class="wrap">
-<!-- DRAFT: this page's text was filled in as a first draft. Check every detail (materials, steps, numbers, sources) and edit to match what you actually did. -->
 
 <section class="paper page-hero">
-  <span class="corner br">PRJ-05 · SCALE 1:1</span>
+  <span class="corner br">PRJ-04 · DWG 002</span>
   <nav class="crumbs"><a href="index.html#explore">Projects</a> / GD&amp;T Analysis</nav>
-  <span class="lbl">DRAWING ANALYSIS · PROJECT 05</span>
-  <h1>GD&amp;T Analysis &amp; Drawing Update</h1>
-  <p class="lead">I reviewed a provided part drawing, found where it failed to communicate design intent, and re-toleranced it to ASME Y14.5 with a datum reference frame, feature control frames, and surface finish callouts.</p>
-    <div class="jump"><a href="#compare">Before / after</a><a href="#datums">Datums</a><a href="#fcf">Feature controls</a><a href="#finish">Surface finish</a><a href="#mbd">3D / MBD</a></div>
+  <span class="lbl">DRAWING ANALYSIS · PROJECT 04</span>
+  <h1>GD&amp;T Drawing Update</h1>
+  <p class="lead">I took the block drawing from a micrometer stand, worked out what each of its 15 features does, picked a datum reference frame from how the stand is used, and re-toleranced it to ASME Y14.5-2018.</p>
     <dl class="facts">
-      <div><dt>Part</dt><dd>Mounting bracket</dd></div>
+      <div><dt>Part</dt><dd>Micrometer stand block</dd></div>
+      <div><dt>Material</dt><dd>Steel, as machined</dd></div>
       <div><dt>Standard</dt><dd>ASME Y14.5-2018</dd></div>
-      <div><dt>Software</dt><dd>SolidWorks</dd></div>
-      <div><dt>Units</dt><dd>Millimeter</dd></div>
+      <div><dt>Features reviewed</dt><dd>15</dd></div>
     </dl>
 </section>
 
-<section id="compare">
-  <div class="section-head reveal"><span class="lbl">01 · before / after</span><h2>The drawing</h2><p>Click either drawing to open it full size.</p></div>
-  <div class="grid-2 compare">
-    <figure class="reveal">
-      <a href="images/gdt-original.jpg" target="_blank"><div class="media ar-4-3 contain"><img src="images/gdt-original.jpg" alt="Original drawing" data-label="Original drawing" loading="lazy"></div></a>
-      <figcaption><b>FIG. 1</b>Original drawing, as provided. <span class="hint">View full size ↗</span></figcaption>
-    </figure>
-    <figure class="reveal">
-      <a href="images/gdt-updated.jpg" target="_blank"><div class="media ar-4-3 contain"><img src="images/gdt-updated.jpg" alt="Your updated drawing" data-label="Your updated drawing" loading="lazy"></div></a>
-      <figcaption><b>FIG. 2</b>My revision with GD&amp;T applied. <span class="hint">View full size ↗</span></figcaption>
-    </figure>
-  </div>
-  <h3 style="margin-top:36px">Problems with the original</h3>
-  <div class="grid-3">
-    <div class="box reveal"><span class="num">01</span><p>No datum reference frame. Features were located with ± coordinate tolerances that stack up and can't be inspected consistently.</p></div>
-    <div class="box reveal"><span class="num">02</span><p>The hole pattern had no positional control, so there was no guarantee the mating bolts would assemble.</p></div>
-    <div class="box reveal"><span class="num">03</span><p>No surface finish callouts, so the machinist had to guess which faces were functional.</p></div>
-  </div>
-</section>
-
-<section id="datums">
-  <div class="section-head reveal"><span class="lbl">02 · datum structure</span><h2>How the part is located</h2><p>I picked the datums to match how the part actually sits in its assembly, so the tolerances describe real function.</p></div>
-  <div class="grid-3">
-    <div class="box datum-box reveal"><span class="datum">A</span><div><h3>Primary</h3><p>The bottom mounting face. It's the largest mating surface and constrains 3 degrees of freedom (3 points of contact).</p></div></div>
-    <div class="box datum-box reveal"><span class="datum">B</span><div><h3>Secondary</h3><p>The long side edge. It constrains 2 more degrees of freedom (2 points of contact).</p></div></div>
-    <div class="box datum-box reveal"><span class="datum">C</span><div><h3>Tertiary</h3><p>The short end face. It constrains the final degree of freedom (1 point of contact).</p></div></div>
-  </div>
-</section>
-
-<section id="fcf">
-  <div class="section-head reveal"><span class="lbl">03 · feature control frames</span><h2>What I controlled and why</h2></div>
-  <div class="table-wrap reveal">
-    <table>
-      <thead><tr><th>Feature</th><th>Control</th><th>Feature control frame</th><th>Justification</th></tr></thead>
-      <tbody>
-        <tr><td><strong>Bottom face (Datum A)</strong></td><td>Flatness</td><td><span class="fcf"><span>⏥</span><span>0.05</span></span></td><td>It seats against the mating part. A warped face would rock and throw off every feature referenced to it.</td></tr>
-        <tr><td><strong>4× mounting holes</strong></td><td>Position</td><td><span class="fcf"><span>⌖</span><span>⌀0.10 Ⓜ</span><span>A</span><span>B</span><span>C</span></span></td><td>Guarantees the bolts assemble. MMC gives bonus tolerance as the holes depart from their smallest size, which lowers cost.</td></tr>
-        <tr><td><strong>Side wall</strong></td><td>Perpendicularity</td><td><span class="fcf"><span>⟂</span><span>0.08</span><span>A</span></span></td><td>It has to stand square to the mounting face so mating parts line up.</td></tr>
-        <tr><td><strong>Outer profile</strong></td><td>Profile of a surface</td><td><span class="fcf"><span>⌓</span><span>0.25</span><span>A</span><span>B</span><span>C</span></span></td><td>Controls the size, form, and location of the contour in one callout. It isn't a tight fit, so the tolerance can be loose.</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p class="note">Tolerance values are in millimeters.</p>
-</section>
-
-<section id="finish">
-  <div class="section-head reveal"><span class="lbl">04 · surface finish</span><h2>Surface finish callouts</h2><p>A tight finish only where function needs it. Over-specifying finish adds machining passes and cost.</p></div>
-  <div class="table-wrap reveal">
-    <table>
-      <thead><tr><th>Surface</th><th>Callout (Ra)</th><th>Typical process</th><th>Why</th></tr></thead>
-      <tbody>
-        <tr><td><strong>Datum A mounting face</strong></td><td>63 µin (1.6 µm)</td><td>Finish milling</td><td>Even contact with the mating part.</td></tr>
-        <tr><td><strong>Locating pin hole</strong></td><td>32 µin (0.8 µm)</td><td>Reaming or boring</td><td>Precision fit with the locating pin.</td></tr>
-        <tr><td><strong>All other surfaces</strong></td><td>125 µin (3.2 µm)</td><td>Standard machining</td><td>Non-functional, so the default finish keeps cost down.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section id="mbd" class="split">
-  <figure class="reveal">
-    <div class="media ar-4-3 contain"><img src="images/gdt-3d-model.jpg" alt="3D model with GD&amp;T annotations" data-label="3D model with GD&amp;T annotations" loading="lazy"></div>
-    <figcaption><b>FIG. 3</b>The 3D model with the same datums and tolerances attached as PMI in SolidWorks MBD.</figcaption>
-  </figure>
-  <div class="reveal">
-    <span class="lbl">05 · model-based definition</span>
-    <h2>Taking it to 3D</h2>
-    <p class="muted">In model-based definition (MBD), the tolerances, datums, and finish callouts live directly on the 3D CAD model as product and manufacturing information (PMI) rather than only on a 2D drawing. CAM and inspection software can read that data directly, which cuts down on re-entry errors between design, the shop, and quality.</p>
-    <p class="muted">I applied the same datum scheme and feature control frames to the 3D model with SolidWorks DimXpert, so the model itself carries everything needed to make and inspect the part.</p>
-  </div>
-</section>
-
 <section>
-  <span class="lbl">// summary</span>
-  <h2>Design intent</h2>
-  <p class="muted" style="max-width:70ch">The bracket's job is to mount securely and hold its mating parts in line, so the mounting face, the bolt-hole pattern, and the side wall are the features that matter most. The updated drawing ties those features to a single datum reference frame with tolerances sized to their function, and leaves everything else at default tolerances and finish, so any shop can produce a working part without paying for precision it doesn't need.</p>
-  <h3 style="margin-top:28px">References</h3>
-  <ol class="refs">
-    <li>ASME Y14.5-2018, <em>Dimensioning and Tolerancing</em>. American Society of Mechanical Engineers, 2019.</li>
-    <li>MECH 200 lecture notes, "GD&amp;T," Colorado State University, Fall 2026.</li>
-  </ol>
+  <div class="section-head reveal"><span class="lbl">// the drawing</span><h2>Updated drawing</h2><p>Click the drawing to open it full size.</p></div>
+  <figure class="reveal"><a href="images/gdt-updated.jpg" target="_blank"><div class="media ar-4-3 contain"><img src="images/gdt-updated.jpg" alt="Micrometer stand block drawing, Dwg. 002, with GD&amp;T feature control frames" data-label="Updated drawing" loading="lazy"></div></a><figcaption><b>FIG. 1</b>Micrometer Stand Block, Dwg. 002, with my datums and feature control frames. <span class="hint">View full size ↗</span></figcaption></figure>
+</section>
+
+<section class="split top" style="padding-top:0">
+  <div class="reveal">
+    <span class="lbl">// datum reference frame</span>
+    <h2>Why these datums</h2>
+  </div>
+  <div class="reveal">
+    <ul class="checklist">
+      <li><strong>A, bottom face:</strong> The stand's main job is to sit still on the bench, and this face sets the micrometer's 45° tilt.</li>
+      <li><strong>B, front side face:</strong> The longest face square to A. It sets the direction the jaw slides and centers the tapped hole and jaw slot.</li>
+      <li><strong>C, right end face:</strong> The lead screw passes through this end, so it locates the slot that holds the screw in place.</li>
+    </ul>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <h3>Feature control frames</h3>
+  <div class="table-wrap reveal">
+    <table>
+      <thead><tr><th>Feature</th><th>Why it matters</th><th>Control</th><th>Tolerance</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Bottom face (A)</strong></td><td>Only surface touching the bench</td><td>Flatness</td><td>.002</td></tr>
+        <tr><td><strong>Front side face (B)</strong></td><td>Out of square skews jaw travel</td><td>Perpendicularity</td><td>.002 | A</td></tr>
+        <tr><td><strong>Right end face (C)</strong></td><td>Out of square runs the tapped hole in crooked</td><td>Perpendicularity</td><td>.003 | A | B</td></tr>
+        <tr><td><strong>3/8-16 UNC-2B tapped hole</strong></td><td>Must line up with the jaw or the lead screw binds</td><td>Position</td><td>Ø.010 Ⓜ | A | B</td></tr>
+        <tr><td><strong>Jaw slot (.625 ±.001)</strong></td><td>Keeps the jaw centered on the lead screw</td><td>Position</td><td>.004 Ⓜ | A | B</td></tr>
+        <tr><td><strong>45° micrometer slot (.500)</strong></td><td>Holds the micrometer at an easy-to-read angle</td><td>Angularity</td><td>.005 | A | B</td></tr>
+        <tr><td><strong>.250 slot</strong></td><td>Located along the length from the lead screw end</td><td>Position</td><td>.010 Ⓜ | A | B | C</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="muted" style="margin-top:14px">The other features (the 45° slot floor, relief notch, top, back and left end faces, and the chamfers) don't touch a mating part, so they stay on the title-block tolerances. The .313 hole and .625 slot depth now dimension from datum A instead of the top face.</p>
+  <p class="note">Sources: ASME Y14.5-2018, <em>Dimensioning and Tolerancing</em>, ASME, 2019. Make It From Metal, "Micrometer Stand" drawing package, Dwgs. 001–005. Annotated drawing created with help from Anthropic's Claude.</p>
+</section>
+<section style="padding-top:0">
     <div class="pager">
       <a href="screwdriver.html"><small>← PREVIOUS</small>Drop-Forged Screwdriver</a>
       <a class="next" href="pgg.html"><small>NEXT →</small>PG&amp;G</a>

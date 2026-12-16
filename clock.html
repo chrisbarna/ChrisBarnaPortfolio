@@ -24,9 +24,8 @@
         <div class="dd-menu">
           <a href="clock.html">Clock <span>01</span></a>
           <a href="coaster.html">CNC Coaster <span>02</span></a>
-          <a href="molded-screwdriver.html">Injection-Molded Screwdriver <span>03</span></a>
-          <a href="screwdriver.html">Drop-Forged Screwdriver <span>04</span></a>
-          <a href="gdt.html">GD&amp;T Analysis <span>05</span></a>
+          <a href="screwdriver.html">Drop-Forged Screwdriver <span>03</span></a>
+          <a href="gdt.html">GD&amp;T Analysis <span>04</span></a>
         </div>
       </div>
       <div class="dd">
@@ -43,148 +42,73 @@
 </header>
 
 <main id="main" class="wrap">
-<!-- DRAFT: structure and process facts follow the MECH 200B Lab Manual (V1, 08-31-26). Personal details (what went wrong, what you'd change, captions) and the cost estimates are first drafts: check and edit them. -->
+<!-- DRAFT: process facts follow the MECH 200B Lab Manual (V1, 08-31-26). Captions and takeaways are first drafts: check and edit them. -->
 
 <section class="paper page-hero">
   <span class="corner br">PRJ-01 · SCALE 1:1</span>
   <nav class="crumbs"><a href="index.html#explore">Projects</a> / Clock</nav>
   <span class="lbl">MECH 200B · PROJECT 01</span>
   <h1>Clock Project</h1>
-  <p class="lead">Five precision parts, turned, milled, and laser cut from raw stock to the drawing package, then assembled into a working desk clock with a pen and pencil holder.</p>
-    <div class="jump"><a href="#process">How I made it</a><a href="#metrology">Metrology</a><a href="#lessons">Lessons learned</a><a href="#cost">Cost analysis</a><a href="#refs">References</a></div>
+  <p class="lead">Five precision parts turned, milled, and laser cut to a drawing package, then assembled into a desk clock with a pen and pencil holder.</p>
     <dl class="facts">
-      <div><dt>Materials</dt><dd>C360 brass, 1018 steel, 6061-T6 aluminum, PMMA</dd></div>
-      <div><dt>Processes</dt><dd>Turning, threading, milling, drilling, laser cutting</dd></div>
-      <div><dt>Equipment</dt><dd>Engine lathe, turret lathe, vertical mill, CO2 laser</dd></div>
-      <div><dt>Parts</dt><dd>5 parts + assembly</dd></div>
+      <div><dt>Materials</dt><dd>Brass, 1018 steel, 6061-T6 aluminum, PMMA</dd></div>
+      <div><dt>Machines</dt><dd>Engine lathe, turret lathe, mill, CO2 laser</dd></div>
+      <div><dt>Tolerance</dt><dd>±0.005 in</dd></div>
+      <div><dt>Parts</dt><dd>5 + assembly</dd></div>
     </dl>
 </section>
 
 <section class="split">
-  <figure class="reveal">
-    <div class="media ar-4-3"><img src="images/clock-final.jpg" alt="Finished clock" data-label="Finished clock" loading="lazy"></div>
-    <figcaption><b>FIG. 1</b>The assembled clock: 6061 aluminum base, laser-cut PMMA face, brass pen holder, and steel pencil holder.</figcaption>
-  </figure>
+  <figure class="reveal"><div class="media ar-4-3"><img src="images/clock-final.jpg" alt="Finished clock" data-label="Finished clock" loading="lazy"></div><figcaption><b>FIG. 1</b>The assembled clock.</figcaption></figure>
   <div class="reveal">
-    <span class="lbl">// overview</span>
-    <h2>The project</h2>
-    <p class="muted">The clock project is MECH 200B's introduction to manual, subtractive manufacturing: turning an engineering drawing package into finished parts that meet spec. It has five parts: a brass nut (001), a brass pen holder (002), a steel pencil holder (003), an aluminum clock base (004), and a PMMA clock face (005).</p>
-    <p class="muted">Most critical dimensions are held to ±0.005 in, and the grade comes from precision and care: every part is checked against a metrology sheet, and the finished clock is graded on dimensions, surface finish (600 grit or better), burrs, and the clear coat.</p>
+    <span class="lbl">// how I made it</span>
+    <h2>The process</h2>
+    <ul class="checklist">
+      <li><strong>Pen &amp; pencil holders:</strong> Turned brass and 1018 steel on the engine lathe; die-cut 3/8-16 threads on the pen holder, tapped 1/4-20 in the pencil holder.</li>
+      <li><strong>Brass nut:</strong> Center drilled, drilled, and tapped 3/8-16 on the turret lathe, then faced to 0.250 in thick.</li>
+      <li><strong>Aluminum base:</strong> Milled to 8.000 in, drilled, countersunk, and counterbored on the manual mill, with the clock-face slot cut on the CNC.</li>
+      <li><strong>Face &amp; assembly:</strong> Laser-cut the PMMA face, sanded every part to 600 grit, clear-coated the holders, and assembled the clock.</li>
+    </ul>
   </div>
 </section>
 
-<section id="process">
-  <div class="section-head reveal"><span class="lbl">01 · process</span><h2>How I made it</h2><p>From raw stock to an assembled clock, following the lab's process sheets for each part.</p></div>
-  <ol class="steps">
-    <li class="step reveal">
-      <figure class="media ar-4-3"><img src="images/clock-step1.jpg" alt="Clock: step 1 photo" data-label="Clock: step 1 photo" loading="lazy"></figure>
-      <div><h3>Brass pen holder &amp; steel pencil holder</h3><p>On the manual engine lathe I faced 5/8 in C360 brass and 1018 steel round stock to length, turned a 0.370 in boss on the pen holder and cut 3/8-16 UNC threads onto it with a die, and drilled the 0.500 in bores to depth. The pencil holder was tapped 1/4-20 on the lathe. Facing cuts were limited to 0.030 in per pass, with both parts measured often against their 2.000 in length.</p></div>
-    </li>
-    <li class="step reveal">
-      <figure class="media ar-4-3"><img src="images/clock-step2.jpg" alt="Clock: step 2 photo" data-label="Clock: step 2 photo" loading="lazy"></figure>
-      <div><h3>Brass nut on the turret lathe</h3><p>The 3/8-16 nut was made from 9/16 in C360 hex stock on the turret lathe: center drill, 5/16 in drill, and 3/8-16 tap from the turret, then deburr. The trick is reversing the spindle the moment the tap reaches its mark, or the work pulls out of the collet. Then I flipped the part and finished the other face to 0.250 in thick.</p></div>
-    </li>
-    <li class="step reveal">
-      <figure class="media ar-4-3"><img src="images/clock-step3.jpg" alt="Clock: step 3 photo" data-label="Clock: step 3 photo" loading="lazy"></figure>
-      <div><h3>Milling the aluminum base</h3><p>On the vertical mill I trammed the vise, faced the 2 in × 0.375 in 6061-T6 bar to 8.000 in with a 3/4 in end mill (conventional roughing, then a light climb-cut finishing pass), and used an edge finder and the DRO to locate the holes. Each hole was center drilled and drilled; one was countersunk and the 25/64 in hole was counterbored 7/8 in to 0.260 in deep. Then I milled the initials pocket, stamped my initials, filed 1/16 in chamfers, and the clock-face slot was cut on the CNC.</p></div>
-    </li>
-    <li class="step reveal">
-      <figure class="media ar-4-3"><img src="images/clock-step4.jpg" alt="Clock: step 4 photo" data-label="Clock: step 4 photo" loading="lazy"></figure>
-      <div><h3>Clock face, finishing &amp; assembly</h3><p>The 1/8 in PMMA clock face was cut on the CO2 laser with its protective film left on until the end. I sanded every part to at least 600 grit, removed all burrs, gave the pen and pencil holders a clear coat in the paint room, and assembled everything: holders threaded onto the base, movement and hands installed in the face, and felt pads on the bottom.</p></div>
-    </li>
-  </ol>
-  <!-- OPTIONAL VIDEO: upload to YouTube (Unlisted is fine), click Share → Embed,
-       paste the iframe inside the div below, then delete these comment markers.
-  <div class="media ar-16-9" style="margin-top:44px">PASTE IFRAME HERE</div>
-  -->
+<section style="padding-top:0">
+  <div class="grid-2">
+    <figure class="reveal"><div class="media ar-4-3"><img src="images/clock-step1.jpg" alt="Clock process photo 1" data-label="Clock process photo 1" loading="lazy"></div><figcaption><b>FIG. 2</b>Turning on the engine lathe.</figcaption></figure>
+    <figure class="reveal"><div class="media ar-4-3"><img src="images/clock-step2.jpg" alt="Clock process photo 2" data-label="Clock process photo 2" loading="lazy"></div><figcaption><b>FIG. 3</b>Milling the aluminum base.</figcaption></figure>
+  </div>
 </section>
 
-<section id="metrology">
-  <div class="section-head reveal"><span class="lbl">02 · metrology</span><h2>Holding the tolerances</h2><p>Every part is checked against a metrology sheet. These are the key features from the drawing package.</p></div>
+<section style="padding-top:0">
+  <h3>Key tolerances</h3>
   <div class="table-wrap reveal">
     <table>
-      <thead><tr><th>Part</th><th>Feature</th><th>Nominal</th><th>Tolerance</th><th>Measured with</th></tr></thead>
+      <thead><tr><th>Part</th><th>Feature</th><th>Nominal</th><th>Tolerance</th></tr></thead>
       <tbody>
-        <tr><td><strong>Brass nut (001)</strong></td><td>Thickness</td><td>0.250 in</td><td>±0.005 in</td><td>Calipers</td></tr>
-        <tr><td><strong>Brass pen holder (002)</strong></td><td>Length / threaded boss</td><td>2.000 in / 0.370 in</td><td>±0.005 in</td><td>Calipers, 3/8-16 nut</td></tr>
-        <tr><td><strong>Brass pen holder (002)</strong></td><td>Inside diameter</td><td>0.500 in</td><td>±0.005 in</td><td>Calipers</td></tr>
-        <tr><td><strong>Steel pencil holder (003)</strong></td><td>Length / inside diameter</td><td>2.000 in / 0.500 in</td><td>±0.005 in</td><td>Calipers</td></tr>
-        <tr><td><strong>Aluminum base (004)</strong></td><td>Length</td><td>8.000 in</td><td>±0.005 in</td><td>Calipers</td></tr>
-        <tr><td><strong>Aluminum base (004)</strong></td><td>Counterbore depth</td><td>0.260 in</td><td>±0.005 in</td><td>Calipers</td></tr>
-        <tr><td><strong>Aluminum base (004)</strong></td><td>Hole locations from left edge</td><td>0.75 in and 7.25 in</td><td>±0.005 in</td><td>Calipers</td></tr>
-        <tr><td><strong>All parts</strong></td><td>Surface finish</td><td>600 grit or finer</td><td>N/A</td><td>Visual inspection</td></tr>
+        <tr><td><strong>Pen holder</strong></td><td>Length / threaded boss</td><td>2.000 / 0.370 in</td><td>±0.005 in</td></tr>
+        <tr><td><strong>Pencil holder</strong></td><td>Length / inside diameter</td><td>2.000 / 0.500 in</td><td>±0.005 in</td></tr>
+        <tr><td><strong>Base</strong></td><td>Length / counterbore depth</td><td>8.000 / 0.260 in</td><td>±0.005 in</td></tr>
+        <tr><td><strong>Brass nut</strong></td><td>Thickness</td><td>0.250 in</td><td>±0.005 in</td></tr>
       </tbody>
     </table>
   </div>
 </section>
 
-<section id="lessons">
-  <div class="section-head reveal"><span class="lbl">03 · reflection</span><h2>Lessons learned</h2><p>What I'd tell a student walking into this lab next semester.</p></div>
-  <div class="grid-3">
-    <div class="box reveal"><span class="num">01</span><h3>Hardest part</h3><p>Getting the threads right. The die and tap have to start square and stop at exactly the right moment, and running a die into the shoulder or a tap past its mark damages the threads or pulls the part out of the collet.</p></div>
-    <div class="box reveal"><span class="num">02</span><h3>What I'd change</h3><p>I'd measure even more often near final size and take smaller finishing passes. With ±0.005 in tolerances, a single extra pass is the difference between in spec and scrap.</p></div>
-    <div class="box reveal"><span class="num">03</span><h3>Tip for future students</h3><p>Slow is precise, and precise is fast. Practice each move "in the air" before cutting, and read the print and process sheet before you turn on the machine.</p></div>
+<section class="split top" style="padding-top:0">
+  <div class="reveal">
+    <span class="lbl">// takeaways</span>
+    <h2>What I learned</h2>
+  </div>
+  <div class="reveal">
+    <ul class="checklist">
+      <li><strong>Threads take finesse:</strong> A die or tap that runs past its stop ruins the threads or pulls the part out of the collet.</li>
+      <li><strong>Measure constantly:</strong> At ±0.005 in, one extra pass is the difference between in spec and scrap.</li>
+      <li><strong>Slow is fast:</strong> Read the print first and practice each move before cutting.</li>
+    </ul>
+    <p class="note" style="margin-top:20px">Source: MECH 200B Lab Manual, Version 1. Engineering Manufacturing Education Center (EMEC), Colorado State University, 2026.</p>
   </div>
 </section>
-
-<section id="cost">
-  <div class="section-head reveal"><span class="lbl">04 · econometrics</span><h2>One-off vs. mass production</h2>
-    <p>A one-off part has almost no setup cost but takes a lot of machine and labor time. Mass production spends heavily up front on tooling, fixtures, and programming, then makes each part fast and cheap. Spreading the setup cost over the quantity shows where each approach wins.</p></div>
-  <div class="formula reveal">
-    <small>Cost model per part</small>
-    Unit cost = Material + (Setup &amp; tooling ÷ Quantity) + (Cycle time ÷ 60 min/hr) × Shop rate
-    <span class="where">Shop rate = machine rate + labor rate ($/hr). Setup &amp; tooling is a one-time cost: fixtures, molds, dies, CNC programming.</span>
-  </div>
-  <!-- EDIT: These numbers are estimates. Replace each value="..." with your own. -->
-  <div class="calc reveal" data-calc>
-    <div class="calc-col" data-scenario="oneoff">
-      <h3>Custom one-off</h3>
-      <p class="sub">How I made it in the lab</p>
-      <label>Material cost per part ($) <input type="number" min="0" step="0.01" value="25" data-k="mat"></label>
-      <label>Setup &amp; tooling, one-time ($) <input type="number" min="0" step="1" value="0" data-k="setup"></label>
-      <label>Cycle time per part (min) <input type="number" min="0" step="0.05" value="600" data-k="time"></label>
-      <label>Shop rate, machine + labor ($/hr) <input type="number" min="0" step="1" value="60" data-k="rate"></label>
-      <label>Quantity (parts) <input type="number" min="1" step="1" value="1" data-k="qty"></label>
-      <div class="calc-out"><div class="eq" data-out="eq"></div><div class="big" data-out="unit"></div><div class="total" data-out="total"></div></div>
-    </div>
-    <div class="calc-col mass" data-scenario="mass">
-      <h3>Mass production</h3>
-      <p class="sub">Improved process at scale</p>
-      <label>Material cost per part ($) <input type="number" min="0" step="0.01" value="9" data-k="mat"></label>
-      <label>Setup &amp; tooling, one-time ($) <input type="number" min="0" step="1" value="30000" data-k="setup"></label>
-      <label>Cycle time per part (min) <input type="number" min="0" step="0.05" value="6" data-k="time"></label>
-      <label>Shop rate, machine + labor ($/hr) <input type="number" min="0" step="1" value="85" data-k="rate"></label>
-      <label>Quantity (parts) <input type="number" min="1" step="1" value="10000" data-k="qty"></label>
-      <div class="calc-out"><div class="eq" data-out="eq"></div><div class="big" data-out="unit"></div><div class="total" data-out="total"></div></div>
-    </div>
-    <div class="calc-summary" data-summary></div>
-  </div>
-  <p class="note" style="margin-top:12px">Estimated values. Material cost covers the brass, steel, aluminum, and PMMA stock plus the clock movement, at typical retail prices. Lab cycle time is my approximate total time across all five parts; mass-production times are typical for the processes in the table below. Shop rates are typical for US machine shops (machine plus labor).</p>
-
-  <h3 style="margin-top:40px">How I'd change the process at scale</h3>
-  <div class="table-wrap reveal">
-    <table>
-      <thead><tr><th>Operation</th><th>Lab process (one-off)</th><th>Mass-production process</th><th>Why it's cheaper or faster</th></tr></thead>
-      <tbody>
-        <tr><td><strong>Pen &amp; pencil holders</strong></td><td>Manual engine lathe, one part at a time</td><td>CNC lathe or Swiss-type screw machine with a bar feeder</td><td>Runs unattended, with threads cut in the same cycle</td></tr>
-        <tr><td><strong>Brass nut</strong></td><td>Turret lathe, flipped by hand</td><td>Automatic screw machine, or buy standard nuts</td><td>Seconds per part, or no machining at all</td></tr>
-        <tr><td><strong>Aluminum base</strong></td><td>Manual mill with several tool changes</td><td>CNC machining center with a multi-part fixture</td><td>One program and one setup for every hole, pocket, and slot</td></tr>
-        <tr><td><strong>Clock face</strong></td><td>CO2 laser, one blank at a time</td><td>Laser cutting faces nested on full PMMA sheets</td><td>Many faces per sheet and less scrap</td></tr>
-        <tr><td><strong>Finishing</strong></td><td>Hand sanding and spray clear coat</td><td>Vibratory tumbling and automated coating</td><td>Hundreds of parts finished at once</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p class="muted">Below the break-even quantity above, making clocks by hand on manual machines is cheaper because there is no tooling to pay off. Past it, CNC programs, fixtures, and bar-fed lathes win. The trade-offs are the up-front investment, small design changes to suit automated machines, and a quality-control plan to catch a bad setting before it is repeated on thousands of parts.</p>
-</section>
-
-<section id="refs">
-  <span class="lbl">// references</span>
-  <h2>Sources</h2>
-  <ol class="refs">
-    <li>MECH 200B Lab Manual, Version 1. Engineering Manufacturing Education Center (EMEC), Colorado State University, 2026.</li>
-    <li>S. Kalpakjian and S. R. Schmid, <em>Manufacturing Engineering and Technology</em>, 8th ed. Pearson, 2020.</li>
-    <li>E. Oberg et al., <em>Machinery's Handbook</em>, 31st ed. Industrial Press, 2020.</li>
-  </ol>
+<section style="padding-top:0">
     <div class="pager">
       <a href="index.html#explore"><small>← PREVIOUS</small>Home</a>
       <a class="next" href="coaster.html"><small>NEXT →</small>CNC Coaster</a>

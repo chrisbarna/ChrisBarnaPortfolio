@@ -7,11 +7,11 @@ HOME
   (the Lab Work card uses clock-final.jpg)
 
 PROJECTS
-  Clock:                         clock-final.jpg  clock-step1.jpg ... clock-step4.jpg
-  CNC Coaster:                   coaster-final.jpg  coaster-step1.jpg ... coaster-step3.jpg
-  Injection-Molded Screwdriver:  molded-screwdriver-final.jpg  molded-screwdriver-step1.jpg ... -step3.jpg
-  Drop-Forged Screwdriver:       screwdriver-final.jpg  screwdriver-step1.jpg ... screwdriver-step5.jpg
-  gdt-original.jpg       gdt-updated.jpg        gdt-3d-model.jpg
+  Each project page has 3 photos: the finished part + 2 process photos.
+  Clock:                    clock-final.jpg        clock-step1.jpg        clock-step2.jpg
+  CNC Coaster:              coaster-final.jpg      coaster-step1.jpg      coaster-step2.jpg
+  Drop-Forged Screwdriver:  screwdriver-final.jpg  screwdriver-step1.jpg  screwdriver-step2.jpg
+  GD&T Analysis:           gdt-updated.jpg  (already added, the drawing from your GD&T document)
 
 EXPERIENCE
   pgg-1.jpg        pgg-2.jpg        pgg-3.jpg
