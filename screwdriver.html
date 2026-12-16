@@ -42,7 +42,7 @@
 </header>
 
 <main id="main" class="wrap">
-<!-- DRAFT: process facts follow the MECH 200B Lab Manual (V1, 08-31-26). Captions and takeaways are first drafts: check and edit them. -->
+<!-- DRAFT: process facts follow the MECH 200B Lab Manual (V1, 08-31-26). Captions, takeaways, and the cost estimates (prices, hours, machine rate) are first drafts: check and edit them. -->
 
 <section class="paper page-hero">
   <span class="corner br">PRJ-03 · SCALE 1:1</span>
@@ -75,6 +75,47 @@
     <figure class="reveal"><div class="media ar-4-3"><img src="images/screwdriver-step1.jpg" alt="Screwdriver process photo 1" data-label="Screwdriver process photo 1" loading="lazy"></div><figcaption><b>FIG. 2</b>Forging the tip.</figcaption></figure>
     <figure class="reveal"><div class="media ar-4-3"><img src="images/screwdriver-step2.jpg" alt="Screwdriver process photo 2" data-label="Screwdriver process photo 2" loading="lazy"></div><figcaption><b>FIG. 3</b>Tempering by chasing the color bands.</figcaption></figure>
   </div>
+</section>
+
+<section id="cost" style="padding-top:0">
+  <div class="section-head reveal"><span class="lbl">// cost &amp; production</span><h2>What one screwdriver costs</h2><p>Raw materials plus machinist labor at $27.00/hr, the US median wage for machinists [1].</p></div>
+  <div class="grid-2">
+    <div class="table-wrap reveal" style="margin:0">
+      <table>
+        <thead><tr><th>One screwdriver, made in the EMEC</th><th>Cost</th></tr></thead>
+        <tbody>
+        <tr><td>O1 tool steel drill rod (blank)</td><td>$7.00</td></tr>
+        <tr><td>Quench oil, grinding wheels, consumables</td><td>$1.00</td></tr>
+        <tr><td><strong>Materials</strong></td><td><strong>$8.00</strong></td></tr>
+        <tr><td><strong>Labor:</strong> 3 hr × $27.00/hr</td><td><strong>$81.00</strong></td></tr>
+        <tr><td><strong>Total:</strong> $8.00 + 3 hr × $27.00/hr</td><td><strong>$89.00</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="reveal">
+      <h3 style="margin-top:0">Making it faster and cheaper</h3>
+      <ul class="checklist">
+      <li><strong>Blank:</strong> Bar-fed CNC lathe that turns and knurls in one cycle, running unattended.</li>
+      <li><strong>Tip:</strong> Closed-die drop forging on a press, so every tip comes out the same shape.</li>
+      <li><strong>Grinding:</strong> Automated form grinding instead of hand grinding.</li>
+      <li><strong>Heat treat:</strong> Induction hardening and furnace tempering at controlled temperatures instead of a torch and color bands.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 style="margin-top:40px">Making 10,000 screwdrivers</h3>
+  <div class="table-wrap reveal">
+    <table>
+      <thead><tr><th></th><th>EMEC processes (with labor)</th><th>Automated (no labor)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Cost per unit</strong></td><td>$8.00 + 3 hr × $27.00/hr = <strong>$89.00</strong></td><td>$4.00 + (2.5 min ÷ 60 min/hr) × $40.00/hr + $15,000 ÷ 10,000 = <strong>$7.17</strong></td></tr>
+        <tr><td><strong>Total cost</strong></td><td>10,000 × $89.00 = <strong>$890,000</strong></td><td>10,000 × $7.17 = <strong>$71,700</strong></td></tr>
+        <tr><td><strong>Time</strong></td><td>10,000 × 3 hr = <strong>30,000 labor hours</strong>, about 14 years for one full-time machinist</td><td>10,000 × 2.5 min ÷ 60 min/hr = <strong>417 machine hours</strong>; about 1.5 weeks running 24/7, limited by the CNC lathe at 1.5 min per part</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="muted">Automation makes 10,000 screwdrivers for about 12× less money and 72× less time, even though it means paying $15,000 up front for forging dies, CNC programs, and heat-treat fixtures.</p>
+  <p class="note">Estimates. Material prices are typical small-quantity retail; automated material uses bulk pricing. Automated cycle time: 1.5 min turning and knurling on a bar-fed CNC lathe, 0.2 min closed-die forging, 0.6 min form grinding, and 0.2 min of induction hardening and batch tempering. Automated machine cost assumes $40.00/hr for depreciation, power, and tooling, with no operator. [1] U.S. Bureau of Labor Statistics, Occupational Employment and Wages, May 2024, 51-4041 Machinists (median $27.00/hr).</p>
 </section>
 
 <section class="split top" style="padding-top:0">
