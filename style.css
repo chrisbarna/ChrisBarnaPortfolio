@@ -66,7 +66,7 @@ header { position: sticky; top: 0; z-index: 30; background: rgba(24, 25, 26, .86
 .dd-menu { position: absolute; top: calc(100% + 10px); left: -8px; min-width: 240px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 6px; opacity: 0; visibility: hidden; transform: translateY(-6px); transition: .2s; box-shadow: 0 20px 40px -20px rgba(0, 0, 0, .7); }
 .dd-menu::before { content: ""; position: absolute; top: -12px; left: 0; right: 0; height: 12px; }
 .dd:hover .dd-menu, .dd.open .dd-menu { opacity: 1; visibility: visible; transform: none; }
-.dd-menu a { display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; border-radius: 8px; text-decoration: none; font-size: 14px; transition: .15s; }
+.dd-menu a { white-space: nowrap; gap: 16px; display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; border-radius: 8px; text-decoration: none; font-size: 14px; transition: .15s; }
 .dd-menu a span { font-family: var(--mono); font-size: 11px; color: var(--muted); }
 .dd-menu a:hover, .dd-menu a.active { background: var(--hover); color: var(--accent); }
 .cta-nav { border: 1px solid var(--accent) !important; color: var(--accent) !important; border-radius: var(--r); margin-left: 6px; }

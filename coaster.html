@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CNC Coaster | Chris B</title>
+  <meta name="description" content="CNC Coaster: Haas CNC mill setup and operation for the Haas Basic Mill Operator certification, from MECH 200B at CSU.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=6">
+  <script src="script.js?v=3" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">CB<b>_</b>Portfolio</a>
+    <button class="burger" aria-label="Open menu">&#9776;</button>
+    <nav class="links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <div class="dd">
+        <button>Projects<span class="chev">&#9660;</span></button>
+        <div class="dd-menu">
+          <a href="clock.html">Clock <span>01</span></a>
+          <a href="coaster.html">CNC Coaster <span>02</span></a>
+          <a href="molded-screwdriver.html">Injection-Molded Screwdriver <span>03</span></a>
+          <a href="screwdriver.html">Drop-Forged Screwdriver <span>04</span></a>
+          <a href="gdt.html">GD&amp;T Analysis <span>05</span></a>
+        </div>
+      </div>
+      <div class="dd">
+        <button>Work Experience<span class="chev">&#9660;</span></button>
+        <div class="dd-menu">
+          <a href="pgg.html">PG&amp;G <span>01</span></a>
+          <a href="blackbolt.html">Blackbolt <span>02</span></a>
+        </div>
+      </div>
+      <a href="hobbies.html">Hobbies</a>
+      <a href="index.html#contact" class="cta-nav">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+<!-- DRAFT: structure and process facts follow the MECH 200B Lab Manual (V1, 08-31-26). Personal details (what went wrong, what you'd change, captions) and the cost estimates are first drafts: check and edit them. -->
+
+<section class="paper page-hero">
+  <span class="corner br">PRJ-02 · SCALE 1:1</span>
+  <nav class="crumbs"><a href="index.html#explore">Projects</a> / CNC Coaster</nav>
+  <span class="lbl">MECH 200B · PROJECT 02</span>
+  <h1>CNC Coaster &amp; Haas Certification</h1>
+  <p class="lead">A coaster machined on a Haas CNC vertical machining center, set up and run by me as the practical exam for the Haas Basic Mill Operator certification.</p>
+    <div class="jump"><a href="#process">How I made it</a><a href="#lessons">Lessons learned</a><a href="#cost">Cost analysis</a><a href="#refs">References</a></div>
+    <dl class="facts">
+      <div><dt>Machine</dt><dd>Haas CNC vertical machining center</dd></div>
+      <div><dt>Skills</dt><dd>Work offsets, tool offsets, setup, run</dd></div>
+      <div><dt>Certification</dt><dd>Haas Basic Mill Operator (2026)</dd></div>
+      <div><dt>Material</dt><dd>Aluminum</dd></div>
+    </dl>
+</section>
+
+<section class="split">
+  <figure class="reveal">
+    <div class="media ar-4-3"><img src="images/coaster-final.jpg" alt="Finished coaster" data-label="Finished coaster" loading="lazy"></div>
+    <figcaption><b>FIG. 1</b>The finished CNC-machined coaster.</figcaption>
+  </figure>
+  <div class="reveal">
+    <span class="lbl">// overview</span>
+    <h2>The project</h2>
+    <p class="muted">Project 2 moves from manual machines to CNC. The coaster is a simple part, but making it means doing everything a CNC operator does: securing the work, loading tools, setting work and tool offsets, proving out the program, and running the part safely.</p>
+    <p class="muted">Setting up and running the coaster on the Haas mill was the practical part of the Haas Basic Mill Operator exam, and I earned the certification.</p>
+  </div>
+</section>
+
+<section id="process">
+  <div class="section-head reveal"><span class="lbl">01 · process</span><h2>How I made it</h2><p>The steps to take a Haas mill from an empty vise to a finished part.</p></div>
+  <ol class="steps">
+    <li class="step reveal">
+      <figure class="media ar-4-3"><img src="images/coaster-step1.jpg" alt="Coaster: step 1 photo" data-label="Coaster: step 1 photo" loading="lazy"></figure>
+      <div><h3>Controls, tool holding &amp; work setup</h3><p>I learned the Haas control layout (jog handle, modes, overrides, and emergency stop), loaded the tool holders into the machine, and secured the stock in the vise so it was clamped flat and square.</p></div>
+    </li>
+    <li class="step reveal">
+      <figure class="media ar-4-3"><img src="images/coaster-step2.jpg" alt="Coaster: step 2 photo" data-label="Coaster: step 2 photo" loading="lazy"></figure>
+      <div><h3>Setting work &amp; tool offsets</h3><p>I set the X, Y, and Z work offsets so the machine knew where the part was, then measured and set a tool length offset for every tool so the control knew how far each one stuck out of the spindle. A wrong offset is the most common cause of a crash, so I checked each one twice.</p></div>
+    </li>
+    <li class="step reveal">
+      <figure class="media ar-4-3"><img src="images/coaster-step3.jpg" alt="Coaster: step 3 photo" data-label="Coaster: step 3 photo" loading="lazy"></figure>
+      <div><h3>Proving out &amp; running the part</h3><p>Before cutting, I ran the program with reduced rapids and feeds and watched each move against the expected path. Once it was proven out, I ran the coaster, deburred it, and inspected the result.</p></div>
+    </li>
+  </ol>
+  <!-- OPTIONAL VIDEO: upload to YouTube (Unlisted is fine), click Share → Embed,
+       paste the iframe inside the div below, then delete these comment markers.
+  <div class="media ar-16-9" style="margin-top:44px">PASTE IFRAME HERE</div>
+  -->
+</section>
+
+<section id="lessons">
+  <div class="section-head reveal"><span class="lbl">02 · reflection</span><h2>Lessons learned</h2><p>What I'd tell a student walking into this lab next semester.</p></div>
+  <div class="grid-3">
+    <div class="box reveal"><span class="num">01</span><h3>Hardest part</h3><p>Setting offsets correctly. Every number on the offset page translates into where a spinning tool will be, so there is no room for a typo.</p></div>
+    <div class="box reveal"><span class="num">02</span><h3>What I'd change</h3><p>I'd slow down even more on the first run of the program, using single block and lower rapid overrides until every tool has made its first cut.</p></div>
+    <div class="box reveal"><span class="num">03</span><h3>Tip for future students</h3><p>Know where the feed hold and emergency stop are before you press Cycle Start, and keep a hand near them on the first run.</p></div>
+  </div>
+</section>
+
+<section id="cost">
+  <div class="section-head reveal"><span class="lbl">03 · econometrics</span><h2>One-off vs. mass production</h2>
+    <p>A one-off part has almost no setup cost but takes a lot of machine and labor time. Mass production spends heavily up front on tooling, fixtures, and programming, then makes each part fast and cheap. Spreading the setup cost over the quantity shows where each approach wins.</p></div>
+  <div class="formula reveal">
+    <small>Cost model per part</small>
+    Unit cost = Material + (Setup &amp; tooling ÷ Quantity) + (Cycle time ÷ 60 min/hr) × Shop rate
+    <span class="where">Shop rate = machine rate + labor rate ($/hr). Setup &amp; tooling is a one-time cost: fixtures, molds, dies, CNC programming.</span>
+  </div>
+  <!-- EDIT: These numbers are estimates. Replace each value="..." with your own. -->
+  <div class="calc reveal" data-calc>
+    <div class="calc-col" data-scenario="oneoff">
+      <h3>Custom one-off</h3>
+      <p class="sub">How I made it in the lab</p>
+      <label>Material cost per part ($) <input type="number" min="0" step="0.01" value="4" data-k="mat"></label>
+      <label>Setup &amp; tooling, one-time ($) <input type="number" min="0" step="1" value="150" data-k="setup"></label>
+      <label>Cycle time per part (min) <input type="number" min="0" step="0.05" value="20" data-k="time"></label>
+      <label>Shop rate, machine + labor ($/hr) <input type="number" min="0" step="1" value="75" data-k="rate"></label>
+      <label>Quantity (parts) <input type="number" min="1" step="1" value="1" data-k="qty"></label>
+      <div class="calc-out"><div class="eq" data-out="eq"></div><div class="big" data-out="unit"></div><div class="total" data-out="total"></div></div>
+    </div>
+    <div class="calc-col mass" data-scenario="mass">
+      <h3>Mass production</h3>
+      <p class="sub">Optimized CNC process at scale</p>
+      <label>Material cost per part ($) <input type="number" min="0" step="0.01" value="2.5" data-k="mat"></label>
+      <label>Setup &amp; tooling, one-time ($) <input type="number" min="0" step="1" value="8000" data-k="setup"></label>
+      <label>Cycle time per part (min) <input type="number" min="0" step="0.05" value="4" data-k="time"></label>
+      <label>Shop rate, machine + labor ($/hr) <input type="number" min="0" step="1" value="85" data-k="rate"></label>
+      <label>Quantity (parts) <input type="number" min="1" step="1" value="5000" data-k="qty"></label>
+      <div class="calc-out"><div class="eq" data-out="eq"></div><div class="big" data-out="unit"></div><div class="total" data-out="total"></div></div>
+    </div>
+    <div class="calc-summary" data-summary></div>
+  </div>
+  <p class="note" style="margin-top:12px">Estimated values. Material cost is based on typical aluminum plate prices. One-off setup covers programming and setup on a single vise; at scale it covers a multi-part fixture plate and an optimized program. Shop rates are typical for US machine shops (machine plus labor).</p>
+
+  <h3 style="margin-top:40px">How I'd change the process at scale</h3>
+  <div class="table-wrap reveal">
+    <table>
+      <thead><tr><th>Operation</th><th>Lab process (one-off)</th><th>Mass-production process</th><th>Why it's cheaper or faster</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Workholding</strong></td><td>One blank in a vise</td><td>Fixture plate holding many blanks</td><td>Many coasters per cycle, with one setup</td></tr>
+        <tr><td><strong>Toolpaths</strong></td><td>Conservative feeds and speeds</td><td>Optimized high-speed toolpaths</td><td>Shorter cycle time per part</td></tr>
+        <tr><td><strong>Blanks</strong></td><td>Cut individually from stock</td><td>Pre-cut blanks or full-plate machining</td><td>Less handling and less scrap</td></tr>
+        <tr><td><strong>Finishing</strong></td><td>Hand deburring</td><td>Chamfer tool in the program, then tumbling</td><td>No hand work per part</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="muted">CNC already makes repeat parts cheap, so the gains at scale come from loading many parts per cycle and shortening the toolpaths. For very high volumes, a flat part like a coaster could be stamped or fine-blanked, but the tooling only pays off past the break-even quantity above.</p>
+</section>
+
+<section id="refs">
+  <span class="lbl">// references</span>
+  <h2>Sources</h2>
+  <ol class="refs">
+    <li>MECH 200B Lab Manual, Version 1. Engineering Manufacturing Education Center (EMEC), Colorado State University, 2026.</li>
+    <li>Haas Automation, Inc., Haas Mill Operator's Manual. Haas Automation, Inc.</li>
+    <li>S. Kalpakjian and S. R. Schmid, <em>Manufacturing Engineering and Technology</em>, 8th ed. Pearson, 2020.</li>
+  </ol>
+    <div class="pager">
+      <a href="clock.html"><small>← PREVIOUS</small>Clock</a>
+      <a class="next" href="molded-screwdriver.html"><small>NEXT →</small>Injection-Molded Screwdriver</a>
+    </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span data-year>2026</span> Chris B · Mechanical Engineering · Colorado State University</span>
+    <nav>
+      <a href="mailto:chrismbarna@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="resume.pdf" target="_blank">Résumé</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
