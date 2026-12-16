@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Screwdriver | Chris B</title>
-  <meta name="description" content="Lathe-Turned Screwdriver: process, lessons learned, and cost analysis from MECH 200 at CSU.">
+  <title>Drop-Forged Screwdriver | Chris B</title>
+  <meta name="description" content="Drop-Forged Screwdriver: CNC turning, knurling, forging, grinding, and heat treating a screwdriver, from MECH 200B at CSU.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
   <script src="script.js?v=3" defer></script>
 </head>
 <body>
@@ -23,9 +23,10 @@
         <button>Projects<span class="chev">&#9660;</span></button>
         <div class="dd-menu">
           <a href="clock.html">Clock <span>01</span></a>
-          <a href="screwdriver.html">Screwdriver <span>02</span></a>
-          <a href="trivet.html">Trivet <span>03</span></a>
-          <a href="gdt.html">GD&amp;T Analysis <span>04</span></a>
+          <a href="coaster.html">CNC Coaster <span>02</span></a>
+          <a href="molded-screwdriver.html">Injection-Molded Screwdriver <span>03</span></a>
+          <a href="screwdriver.html">Drop-Forged Screwdriver <span>04</span></a>
+          <a href="gdt.html">GD&amp;T Analysis <span>05</span></a>
         </div>
       </div>
       <div class="dd">
@@ -42,50 +43,58 @@
 </header>
 
 <main id="main" class="wrap">
-<!-- DRAFT: this page's text was filled in as a first draft. Check every detail (materials, steps, numbers, sources) and edit to match what you actually did. -->
+<!-- DRAFT: structure and process facts follow the MECH 200B Lab Manual (V1, 08-31-26). Personal details (what went wrong, what you'd change, captions) and the cost estimates are first drafts: check and edit them. -->
 
 <section class="paper page-hero">
-  <span class="corner br">PRJ-02 · SCALE 1:1</span>
-  <nav class="crumbs"><a href="index.html#explore">Projects</a> / Screwdriver</nav>
-  <span class="lbl">MECH 200 · LAB PROJECT 02</span>
-  <h1>Lathe-Turned Screwdriver</h1>
-  <p class="lead">A screwdriver turned and knurled on a manual lathe, with an analysis of what changes when you need fifty thousand of them.</p>
+  <span class="corner br">PRJ-04 · SCALE 1:1</span>
+  <nav class="crumbs"><a href="index.html#explore">Projects</a> / Drop-Forged Screwdriver</nav>
+  <span class="lbl">MECH 200B · PROJECT 04</span>
+  <h1>Drop-Forged Screwdriver</h1>
+  <p class="lead">A steel screwdriver blank CNC turned and knurled, its tip forged and ground, then hardened and tempered by chasing the color bands.</p>
     <div class="jump"><a href="#process">How I made it</a><a href="#lessons">Lessons learned</a><a href="#cost">Cost analysis</a><a href="#refs">References</a></div>
     <dl class="facts">
-      <div><dt>Material</dt><dd>Steel shaft, aluminum handle</dd></div>
-      <div><dt>Processes</dt><dd>Turning, knurling, heat treating</dd></div>
-      <div><dt>Equipment</dt><dd>Manual lathe, knurling tool, grinder</dd></div>
-      <div><dt>Lab time</dt><dd>~6 hours</dd></div>
+      <div><dt>Processes</dt><dd>CNC turning, knurling, forging, grinding</dd></div>
+      <div><dt>Heat treatment</dt><dd>Harden 780–820 °C, temper 150–350 °C</dd></div>
+      <div><dt>Test</dt><dd>File skate test</dd></div>
+      <div><dt>Deliverables</dt><dd>Part, metrology analysis, process sheet</dd></div>
     </dl>
 </section>
 
 <section class="split">
   <figure class="reveal">
-    <div class="media ar-4-3"><img src="images/screwdriver-final.jpg" alt="Finished screwdriver" data-label="Finished screwdriver" loading="lazy"></div>
-    <figcaption><b>FIG. 1</b>The finished screwdriver: a turned steel shaft with a hardened tip and a knurled aluminum handle.</figcaption>
+    <div class="media ar-4-3"><img src="images/screwdriver-final.jpg" alt="Finished forged screwdriver" data-label="Finished forged screwdriver" loading="lazy"></div>
+    <figcaption><b>FIG. 1</b>The finished drop-forged screwdriver.</figcaption>
   </figure>
   <div class="reveal">
     <span class="lbl">// overview</span>
-    <h2>The part</h2>
-    <p class="muted">A screwdriver made on a manual lathe, combining a turned steel shaft with a knurled aluminum handle. The shaft had to fit the handle within a few thousandths of an inch, and the tip had to be shaped and hardened so it would actually drive screws.</p>
-    <p class="muted">I turned, knurled, and finished both parts myself. The result is a screwdriver that works, and I'm proudest of the knurl: a sharp, even diamond pattern with a solid grip.</p>
+    <h2>The project</h2>
+    <p class="muted">Project 4 combines machining, forming, and heat treatment in one part. The blank is turned on a CNC lathe and knurled for grip, the tip is forged to shape and ground, and the tip and shank are heat treated so the screwdriver is hard enough to resist wear without being brittle.</p>
+    <p class="muted">The deliverable is a full package: the forged screwdriver, a metrology analysis of it, and a process sheet I wrote for it, bound together with the injection-molded screwdriver project.</p>
   </div>
 </section>
 
 <section id="process">
-  <div class="section-head reveal"><span class="lbl">01 · process</span><h2>How I made it</h2><p>The main manufacturing steps, from raw stock to finished part.</p></div>
+  <div class="section-head reveal"><span class="lbl">01 · process</span><h2>How I made it</h2><p>The six steps from the lab's process sheet, from raw blank to heat-treated tip.</p></div>
   <ol class="steps">
     <li class="step reveal">
-      <figure class="media ar-4-3"><img src="images/screwdriver-step1.jpg" alt="Screwdriver: step 1 photo" data-label="Screwdriver: step 1 photo" loading="lazy"></figure>
-      <div><h3>Turning the shaft</h3><p>I faced the stock, center drilled it for tailstock support, and turned the shaft to diameter with several roughing passes and a light finishing pass. The shaft diameter was the tightest tolerance on the part, so I checked it with a micrometer before every final pass.</p></div>
+      <figure class="media ar-4-3"><img src="images/screwdriver-step1.jpg" alt="Forged screwdriver: step 1 photo" data-label="Forged screwdriver: step 1 photo" loading="lazy"></figure>
+      <div><h3>Preparing &amp; CNC turning the blank</h3><p>I prepared the steel blank and turned it to shape on the CNC lathe.</p></div>
     </li>
     <li class="step reveal">
-      <figure class="media ar-4-3"><img src="images/screwdriver-step2.jpg" alt="Screwdriver: step 2 photo" data-label="Screwdriver: step 2 photo" loading="lazy"></figure>
-      <div><h3>Knurling the handle</h3><p>I set the knurling tool on center, ran the lathe at a low speed, and fed the knurl in with firm, steady pressure and plenty of cutting oil. A good knurl tracks on the first revolution and forms sharp, even diamonds; a bad one double-tracks and leaves a blurry, shallow pattern.</p></div>
+      <figure class="media ar-4-3"><img src="images/screwdriver-step2.jpg" alt="Forged screwdriver: step 2 photo" data-label="Forged screwdriver: step 2 photo" loading="lazy"></figure>
+      <div><h3>Knurling the handle</h3><p>I knurled the handle for grip. A good knurl tracks on the first revolution and forms sharp, even diamonds; hesitating causes double-tracking.</p></div>
     </li>
     <li class="step reveal">
-      <figure class="media ar-4-3"><img src="images/screwdriver-step3.jpg" alt="Screwdriver: step 3 photo" data-label="Screwdriver: step 3 photo" loading="lazy"></figure>
-      <div><h3>Forming the tip</h3><p>I ground the flat tip to shape, then hardened it by heating it to a cherry red and quenching it in oil, followed by tempering. Hardening keeps the tip from rounding over in use, and tempering gives back some toughness so it doesn't chip or snap.</p></div>
+      <figure class="media ar-4-3"><img src="images/screwdriver-step3.jpg" alt="Forged screwdriver: step 3 photo" data-label="Forged screwdriver: step 3 photo" loading="lazy"></figure>
+      <div><h3>Forging the tip</h3><p>I heated the tip and forged it to shape, using the heat to make the steel plastic enough to form instead of cutting it away.</p></div>
+    </li>
+    <li class="step reveal">
+      <figure class="media ar-4-3"><img src="images/screwdriver-step4.jpg" alt="Forged screwdriver: step 4 photo" data-label="Forged screwdriver: step 4 photo" loading="lazy"></figure>
+      <div><h3>Grinding the tip &amp; shank</h3><p>I ground the forged tip and the shank to their final geometry and cleaned up the forging marks.</p></div>
+    </li>
+    <li class="step reveal">
+      <figure class="media ar-4-3"><img src="images/screwdriver-step5.jpg" alt="Forged screwdriver: step 5 photo" data-label="Forged screwdriver: step 5 photo" loading="lazy"></figure>
+      <div><h3>Heat treating</h3><p>To harden it, I heated the steel slowly to 780–820 °C and quenched it in oil, stirring until it was below 150 °C. Then I tempered it between 150 and 350 °C by "chasing the bands": heating the shank and moving the flame toward the tip until light straw reached the tip, then quenching in water. A file skate test confirmed the tip was hard.</p></div>
     </li>
   </ol>
   <!-- OPTIONAL VIDEO: upload to YouTube (Unlisted is fine), click Share → Embed,
@@ -97,9 +106,9 @@
 <section id="lessons">
   <div class="section-head reveal"><span class="lbl">02 · reflection</span><h2>Lessons learned</h2><p>What I'd tell a student walking into this lab next semester.</p></div>
   <div class="grid-3">
-    <div class="box reveal"><span class="num">01</span><h3>What went wrong</h3><p>My first knurl attempt double-tracked because I eased the tool in instead of committing. I moved to a fresh section, plunged harder on the first revolution, and the pattern tracked cleanly.</p></div>
-    <div class="box reveal"><span class="num">02</span><h3>What I'd change</h3><p>I'd support the work with the tailstock center on every long operation. Even slight deflection on a long, thin shaft shows up as taper along its length.</p></div>
-    <div class="box reveal"><span class="num">03</span><h3>Tip for future students</h3><p>Commit on the first revolution of the knurl. Hesitating is what causes double-tracking.</p></div>
+    <div class="box reveal"><span class="num">01</span><h3>Hardest part</h3><p>Tempering by color. Chasing the bands means reading the steel as it heats, and moving the torch too fast or too slowly overshoots the light straw color at the tip.</p></div>
+    <div class="box reveal"><span class="num">02</span><h3>What I'd change</h3><p>I'd practice the forging blows on scrap first, so the tip needs less grinding afterward.</p></div>
+    <div class="box reveal"><span class="num">03</span><h3>Tip for future students</h3><p>Quench quickly and stir. Stopping early or letting the tip sit changes the final hardness.</p></div>
   </div>
 </section>
 
@@ -111,57 +120,58 @@
     Unit cost = Material + (Setup &amp; tooling ÷ Quantity) + (Cycle time ÷ 60 min/hr) × Shop rate
     <span class="where">Shop rate = machine rate + labor rate ($/hr). Setup &amp; tooling is a one-time cost: fixtures, molds, dies, CNC programming.</span>
   </div>
-  <!-- EDIT: These numbers are EXAMPLES. Replace each value="..." with your own estimates. -->
+  <!-- EDIT: These numbers are estimates. Replace each value="..." with your own. -->
   <div class="calc reveal" data-calc>
     <div class="calc-col" data-scenario="oneoff">
       <h3>Custom one-off</h3>
       <p class="sub">How I made it in the lab</p>
-      <label>Material cost per part ($) <input type="number" min="0" step="0.01" value="6" data-k="mat"></label>
+      <label>Material cost per part ($) <input type="number" min="0" step="0.01" value="5" data-k="mat"></label>
       <label>Setup &amp; tooling, one-time ($) <input type="number" min="0" step="1" value="0" data-k="setup"></label>
-      <label>Cycle time per part (min) <input type="number" min="0" step="0.05" value="150" data-k="time"></label>
+      <label>Cycle time per part (min) <input type="number" min="0" step="0.05" value="180" data-k="time"></label>
       <label>Shop rate, machine + labor ($/hr) <input type="number" min="0" step="1" value="60" data-k="rate"></label>
       <label>Quantity (parts) <input type="number" min="1" step="1" value="1" data-k="qty"></label>
       <div class="calc-out"><div class="eq" data-out="eq"></div><div class="big" data-out="unit"></div><div class="total" data-out="total"></div></div>
     </div>
     <div class="calc-col mass" data-scenario="mass">
       <h3>Mass production</h3>
-      <p class="sub">Improved process at scale</p>
-      <label>Material cost per part ($) <input type="number" min="0" step="0.01" value="1.8" data-k="mat"></label>
-      <label>Setup &amp; tooling, one-time ($) <input type="number" min="0" step="1" value="40000" data-k="setup"></label>
-      <label>Cycle time per part (min) <input type="number" min="0" step="0.05" value="0.75" data-k="time"></label>
+      <p class="sub">Automated forging at scale</p>
+      <label>Material cost per part ($) <input type="number" min="0" step="0.01" value="1.5" data-k="mat"></label>
+      <label>Setup &amp; tooling, one-time ($) <input type="number" min="0" step="1" value="50000" data-k="setup"></label>
+      <label>Cycle time per part (min) <input type="number" min="0" step="0.05" value="0.5" data-k="time"></label>
       <label>Shop rate, machine + labor ($/hr) <input type="number" min="0" step="1" value="95" data-k="rate"></label>
       <label>Quantity (parts) <input type="number" min="1" step="1" value="50000" data-k="qty"></label>
       <div class="calc-out"><div class="eq" data-out="eq"></div><div class="big" data-out="unit"></div><div class="total" data-out="total"></div></div>
     </div>
     <div class="calc-summary" data-summary></div>
   </div>
-  <p class="note" style="margin-top:12px">Estimated values. Material cost is based on typical retail pricing for steel and aluminum round bar. Lab cycle times come from my own time in the shop, mass-production cycle times are typical for the processes in the table below, and shop rates are typical for US machine shops (machine plus labor).</p>
+  <p class="note" style="margin-top:12px">Estimated values. Material cost is based on typical prices for tool-steel bar. Mass-production setup is typical for forging dies, an automated cell, and heat-treat fixtures. Shop rates are typical for US machine shops (machine plus labor).</p>
 
   <h3 style="margin-top:40px">How I'd change the process at scale</h3>
   <div class="table-wrap reveal">
     <table>
       <thead><tr><th>Operation</th><th>Lab process (one-off)</th><th>Mass-production process</th><th>Why it's cheaper or faster</th></tr></thead>
       <tbody>
-        <tr><td><strong>Shaft</strong></td><td>Manual lathe, one part at a time</td><td>CNC Swiss-type screw machine fed from bar stock</td><td>Runs unattended at seconds per part</td></tr>
-        <tr><td><strong>Handle</strong></td><td>Turned and knurled aluminum</td><td>Injection-molded plastic handle</td><td>Cents per part once the mold is paid off</td></tr>
-        <tr><td><strong>Tip</strong></td><td>Hand filing or grinding</td><td>Cold forging, then form grinding</td><td>Repeatable geometry and a much faster cycle</td></tr>
+        <tr><td><strong>Blank</strong></td><td>CNC lathe, one part at a time</td><td>Bar-fed CNC lathe or cold heading</td><td>Runs unattended at seconds per part</td></tr>
+        <tr><td><strong>Tip</strong></td><td>Hand forging with a torch</td><td>Closed-die drop forging on a press</td><td>Repeatable geometry every stroke</td></tr>
+        <tr><td><strong>Grinding</strong></td><td>Hand grinding</td><td>Automated form grinding</td><td>Consistent tips without hand work</td></tr>
+        <tr><td><strong>Heat treatment</strong></td><td>Torch and color bands</td><td>Induction hardening and furnace tempering</td><td>Controlled temperatures for every part</td></tr>
       </tbody>
     </table>
   </div>
-  <p class="muted">Screwdrivers are a textbook mass-production part: once a screw machine is set up and an injection mold is paid for, each one costs very little, which is why the break-even quantity is worth it at tens of thousands of units. The trade-offs are a large up-front investment, a design changed to suit molding and forging, and tight quality control on hardness and tip geometry, since one bad batch means thousands of bad tips.</p>
+  <p class="muted">Forging dies and an automated heat-treat line cost far more than a torch and an anvil, but they turn a three-hour job into seconds per part with consistent hardness. Below the break-even quantity above, the lab process is cheaper; past it, automation wins, as long as hardness and tip geometry are checked on every batch.</p>
 </section>
 
 <section id="refs">
   <span class="lbl">// references</span>
   <h2>Sources</h2>
   <ol class="refs">
+    <li>MECH 200B Lab Manual, Version 1. Engineering Manufacturing Education Center (EMEC), Colorado State University, 2026.</li>
     <li>S. Kalpakjian and S. R. Schmid, <em>Manufacturing Engineering and Technology</em>, 8th ed. Pearson, 2020.</li>
     <li>E. Oberg et al., <em>Machinery's Handbook</em>, 31st ed. Industrial Press, 2020.</li>
-    <li>MECH 200 lecture notes, "Turning and Heat Treatment," Colorado State University, Fall 2026.</li>
   </ol>
     <div class="pager">
-      <a href="clock.html"><small>← PREVIOUS</small>Clock</a>
-      <a class="next" href="trivet.html"><small>NEXT →</small>Trivet</a>
+      <a href="molded-screwdriver.html"><small>← PREVIOUS</small>Injection-Molded Screwdriver</a>
+      <a class="next" href="gdt.html"><small>NEXT →</small>GD&amp;T Analysis</a>
     </div>
 </section>
 </main>
