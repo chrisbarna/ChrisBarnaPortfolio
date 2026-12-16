@@ -42,7 +42,7 @@
 </header>
 
 <main id="main" class="wrap">
-<!-- DRAFT: process facts follow the MECH 200B Lab Manual (V1, 08-31-26). Captions and takeaways are first drafts: check and edit them. -->
+<!-- DRAFT: process facts follow the MECH 200B Lab Manual (V1, 08-31-26). Captions, takeaways, and the cost estimates (prices, hours, machine rate) are first drafts: check and edit them. -->
 
 <section class="paper page-hero">
   <span class="corner br">PRJ-01 · SCALE 1:1</span>
@@ -92,6 +92,52 @@
       </tbody>
     </table>
   </div>
+</section>
+
+<section id="cost" style="padding-top:0">
+  <div class="section-head reveal"><span class="lbl">// cost &amp; production</span><h2>What one clock costs</h2><p>Raw materials plus machinist labor at $27.00/hr, the US median wage for machinists [1].</p></div>
+  <div class="grid-2">
+    <div class="table-wrap reveal" style="margin:0">
+      <table>
+        <thead><tr><th>One clock, made in the EMEC</th><th>Cost</th></tr></thead>
+        <tbody>
+        <tr><td>C360 brass round, 5/8 in × 2.5 in (pen holder)</td><td>$3.00</td></tr>
+        <tr><td>1018 steel round, 5/8 in × 2.18 in (pencil holder)</td><td>$0.75</td></tr>
+        <tr><td>C360 brass hex, 9/16 in (nut)</td><td>$1.50</td></tr>
+        <tr><td>6061-T6 aluminum bar, 2 × 0.375 × 8.12 in (base)</td><td>$6.00</td></tr>
+        <tr><td>1/8 in PMMA sheet (face)</td><td>$2.00</td></tr>
+        <tr><td>Clock movement and hands</td><td>$8.00</td></tr>
+        <tr><td>Clear coat, felt pads, hardware</td><td>$2.00</td></tr>
+        <tr><td><strong>Materials</strong></td><td><strong>$23.25</strong></td></tr>
+        <tr><td><strong>Labor:</strong> 10 hr × $27.00/hr</td><td><strong>$270.00</strong></td></tr>
+        <tr><td><strong>Total:</strong> $23.25 + 10 hr × $27.00/hr</td><td><strong>$293.25</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="reveal">
+      <h3 style="margin-top:0">Making it faster and cheaper</h3>
+      <ul class="checklist">
+      <li><strong>Holders:</strong> CNC lathe or Swiss-type screw machine with a bar feeder, threads cut in the same cycle, running unattended.</li>
+      <li><strong>Brass nut:</strong> Buy standard 3/8-16 brass nuts instead of machining them.</li>
+      <li><strong>Base:</strong> CNC machining center with a multi-part fixture: every hole, counterbore, pocket, and slot in one setup.</li>
+      <li><strong>Face and finishing:</strong> Laser-cut faces nested on full PMMA sheets, then vibratory tumbling and automated clear coat instead of hand sanding.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 style="margin-top:40px">Making 10,000 clocks</h3>
+  <div class="table-wrap reveal">
+    <table>
+      <thead><tr><th></th><th>EMEC processes (with labor)</th><th>Automated (no labor)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Cost per unit</strong></td><td>$23.25 + 10 hr × $27.00/hr = <strong>$293.25</strong></td><td>$15.00 + (10 min ÷ 60 min/hr) × $40.00/hr + $20,000 ÷ 10,000 = <strong>$23.67</strong></td></tr>
+        <tr><td><strong>Total cost</strong></td><td>10,000 × $293.25 = <strong>$2,932,500</strong></td><td>10,000 × $23.67 = <strong>$236,700</strong></td></tr>
+        <tr><td><strong>Time</strong></td><td>10,000 × 10 hr = <strong>100,000 labor hours</strong>, about 48 years for one full-time machinist</td><td>10,000 × 10 min ÷ 60 min/hr = <strong>1,667 machine hours</strong>; about 6.0 weeks running 24/7, limited by the CNC mill at 6 min per part</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="muted">Automation makes 10,000 clocks for about 12× less money and 60× less time, even though it means paying $20,000 up front for CNC programs, a multi-part fixture, and a bar feeder.</p>
+  <p class="note">Estimates. Material prices are typical small-quantity retail; automated material uses bulk pricing. Automated cycle time: 1.5 min per holder on a CNC lathe, 6 min per base on a CNC mill, 0.5 min per face nested on a laser, 0.5 min finishing, and nuts bought in bulk. Automated machine cost assumes $40.00/hr for depreciation, power, and tooling, with no operator. [1] U.S. Bureau of Labor Statistics, Occupational Employment and Wages, May 2024, 51-4041 Machinists (median $27.00/hr).</p>
 </section>
 
 <section class="split top" style="padding-top:0">
